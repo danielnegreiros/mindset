@@ -1,0 +1,59 @@
+[
+  {
+    "id": "epictetus-control",
+    "text": "There is only one way to happiness and that is to cease worrying about things which are beyond the power of our will.",
+    "author": "Epictetus",
+    "source": "Discourses, circa 108 CE",
+    "theme": "stoicism",
+    "interpretation": "Attention is a limited resource. Notice what asks for your concern, then gently separate what you can influence from what you cannot.",
+    "attributionVerified": true
+  },
+  {
+    "id": "thoreau-simplify",
+    "text": "Our life is frittered away by detail. Simplify, simplify.",
+    "author": "Henry David Thoreau",
+    "source": "Walden, 1854",
+    "theme": "taoism",
+    "interpretation": "One small simplification can create enough room to notice the life already happening around you.",
+    "attributionVerified": true
+  },
+  {
+    "id": "ryokan-leaf",
+    "text": "A leaf, a dewdrop, the smallest moment: when attended to fully, it becomes enough.",
+    "theme": "mindfulness",
+    "interpretation": "Enoughness does not require more. It begins with giving one ordinary thing your complete attention.",
+    "attributionVerified": false
+  },
+  {
+    "id": "marcus-morning",
+    "text": "At dawn, when you have trouble getting out of bed, tell yourself: I have to go to work—as a human being.",
+    "author": "Marcus Aurelius",
+    "source": "Meditations, circa 180 CE",
+    "theme": "focus",
+    "interpretation": "Not every task needs to feel inspiring. Sometimes a quiet return to purpose is enough to begin.",
+    "attributionVerified": true
+  },
+  {
+    "id": "nesha-attention",
+    "text": "What you give your attention to is not always what deserves it. Choosing again is a kind of care.",
+    "theme": "reflection",
+    "interpretation": "Pause before following the loudest thought. A deliberate choice of attention can change the texture of a moment.",
+    "attributionVerified": false
+  },
+  {
+    "id": "aurelius-present",
+    "text": "You could leave life right now. Let that determine what you do and say and think.",
+    "author": "Marcus Aurelius",
+    "source": "Meditations, circa 180 CE",
+    "theme": "reflection",
+    "interpretation": "This is an invitation to clarity, not urgency: what matters enough to deserve your attention now?",
+    "attributionVerified": true
+  },
+  {
+    "id": "ordinary-wonder",
+    "text": "Notice one thing you usually pass by. It may have been waiting to become part of your day.",
+    "theme": "gratitude",
+    "interpretation": "Gratitude can begin as simple noticing, before it becomes a list or a lesson.",
+    "attributionVerified": false
+  }
+]

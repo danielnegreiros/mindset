@@ -1,0 +1,8 @@
+[
+  { "id": "attention", "text": "What deserves more of my attention today?", "theme": "reflection" },
+  { "id": "worry", "text": "What can I stop worrying about for now?", "theme": "stoicism" },
+  { "id": "small-win", "text": "What is one small thing I did well?", "theme": "self-compassion" },
+  { "id": "patience", "text": "Where could I be more patient with myself?", "theme": "mindfulness" },
+  { "id": "meaningful", "text": "What would make today feel meaningful?", "theme": "reflection" },
+  { "id": "gratitude", "text": "What ordinary thing am I glad exists?", "theme": "gratitude" }
+]

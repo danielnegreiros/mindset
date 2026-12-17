@@ -1,0 +1,82 @@
+[
+  {
+    "id": "quiet-breathing",
+    "title": "A quiet moment",
+    "description": "Give yourself a few minutes without needing to accomplish anything.",
+    "durationMinutes": 5,
+    "theme": "mindfulness",
+    "instructions": ["Find a comfortable position.", "Let your shoulders soften.", "Notice the natural rhythm of your breathing.", "When attention wanders, gently return to the breath.", "Finish by noticing how you feel."],
+    "reflectionPrompt": "What did you notice when you slowed down?",
+    "hasTimer": true
+  },
+  {
+    "id": "three-breaths",
+    "title": "Three unhurried breaths",
+    "description": "Create a brief pocket of ease when the day feels too fast.",
+    "durationMinutes": 1,
+    "theme": "mindfulness",
+    "instructions": ["Relax your jaw and hands.", "Take one slow breath in, and let it out gently.", "Repeat twice more, without forcing a deep breath.", "Return to the next task carrying less rush."],
+    "reflectionPrompt": "Did any part of you become softer?",
+    "hasTimer": true
+  },
+  {
+    "id": "circle-of-control",
+    "title": "What is mine to hold?",
+    "description": "Separate what is within your influence from what is not.",
+    "durationMinutes": 3,
+    "theme": "stoicism",
+    "instructions": ["Write down one concern on your mind.", "Divide the page into two areas: can influence and cannot control.", "Place each part of the concern in one area.", "Choose one small action in the first area."],
+    "reflectionPrompt": "What becomes lighter when you stop carrying the whole concern?",
+    "hasTimer": false
+  },
+  {
+    "id": "three-good-things",
+    "title": "Three ordinary appreciations",
+    "description": "Notice three things that went quietly well.",
+    "durationMinutes": 2,
+    "theme": "gratitude",
+    "instructions": ["Look back over today, however briefly.", "Name three ordinary things you appreciate.", "For one of them, notice why it mattered.", "No moment is too small."],
+    "reflectionPrompt": "What would have been easy to miss?",
+    "hasTimer": false
+  },
+  {
+    "id": "shoulder-reset",
+    "title": "A shoulder and neck reset",
+    "description": "Release some of the posture the day has left in your body.",
+    "durationMinutes": 3,
+    "theme": "movement",
+    "instructions": ["Sit or stand comfortably.", "Roll each shoulder slowly backward three times.", "Turn your head gently left and right.", "Lengthen the back of your neck.", "Stop at the edge of comfort, never pain."],
+    "reflectionPrompt": "What felt different after moving slowly?",
+    "hasTimer": true
+  },
+  {
+    "id": "window-look",
+    "title": "Look beyond the screen",
+    "description": "Let your attention widen into the distance.",
+    "durationMinutes": 2,
+    "theme": "nature",
+    "instructions": ["Look away from the screen.", "Find the nearest window or doorway.", "Notice the farthest thing you can see.", "Trace the sky, a tree, or a change of light.", "Return gently."],
+    "reflectionPrompt": "What did the wider view make possible?",
+    "hasTimer": false
+  },
+  {
+    "id": "kind-self-note",
+    "title": "Write as a friend",
+    "description": "Offer yourself the tone you would give someone you care about.",
+    "durationMinutes": 4,
+    "theme": "self-compassion",
+    "instructions": ["Write down one difficulty you are carrying.", "Imagine a wise, kind friend responding to you.", "Write what they might say.", "Notice whether you can let even one sentence be true for yourself."],
+    "reflectionPrompt": "What changes when kindness is included?",
+    "hasTimer": false
+  },
+  {
+    "id": "one-thing",
+    "title": "One clear next thing",
+    "description": "Reduce a crowded day to one manageable action.",
+    "durationMinutes": 3,
+    "theme": "focus",
+    "instructions": ["Write down everything competing for your attention.", "Choose one action that would make the next few minutes easier.", "Clear only the small amount of space it needs.", "Give that action three quiet minutes."],
+    "reflectionPrompt": "What became possible after the rest got quieter?",
+    "hasTimer": true
+  }
+]
