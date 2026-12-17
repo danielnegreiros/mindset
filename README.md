@@ -1,5 +1,7 @@
 # Still
 
+https://danielnegreiros.github.io/mindset/
+
 A calm, static, privacy-first mindfulness website built with Vite and TypeScript.
 
 ## Development
