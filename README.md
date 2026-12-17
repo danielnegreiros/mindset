@@ -20,6 +20,19 @@ npm run preview
 
 The static output is written to `dist/` and can be deployed to GitHub Pages or Cloudflare Pages.
 
+## GitHub Pages
+
+This repository includes `.github/workflows/deploy-pages.yml`. To publish:
+
+1. Commit and push the project to the `main` branch.
+2. In GitHub, open **Settings → Pages**.
+3. Under **Build and deployment**, choose **Source: GitHub Actions**.
+4. Open the **Actions** tab and allow the deploy workflow to complete.
+
+The site will be available at:
+
+`https://danielnegreiros.github.io/mindset/`
+
 ## Maintaining content
 
 The website content is stored in plain JSON files under `src/content/`:
