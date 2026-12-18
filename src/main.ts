@@ -27,19 +27,27 @@ const exerciseTheme = document.querySelector<HTMLElement>('#exercise-theme')!
 const exerciseInstructions = document.querySelector<HTMLOListElement>('#exercise-instructions')!
 const reflectionPrompt = document.querySelector<HTMLParagraphElement>('#reflection-prompt')!
 const exerciseFavorite = document.querySelector<HTMLButtonElement>('#exercise-favorite')!
+const exerciseCategory = document.querySelector<HTMLSelectElement>('#exercise-category')!
 const timer = document.querySelector<HTMLElement>('#timer')!
 const timerDisplay = document.querySelector<HTMLTimeElement>('#timer-display')!
 const timerToggle = document.querySelector<HTMLButtonElement>('#timer-toggle')!
 
 let currentQuote = selectRandom(quotes)
 let currentExercise: Exercise | null = null
-let selectedThemes: Theme[] = []
 let timerSeconds = 0
 let timerInterval: number | undefined
 
 function titleTheme(theme: Theme): string {
   return theme.replaceAll('-', ' ').replace(/(^|\s)\w/g, (letter) => letter.toUpperCase())
 }
+
+exerciseCategory.replaceChildren(
+  new Option("Today's thought", 'thought'),
+  new Option('Any category', 'all'),
+  ...[...new Set(exercises.map((exercise) => exercise.theme))]
+    .map((theme) => new Option(titleTheme(theme), theme)),
+)
+exerciseCategory.value = 'thought'
 
 function updateSavedCount(): void {
   const count = getFavoriteQuotes().length + getFavoriteExercises().length
@@ -105,9 +113,7 @@ function renderExercise(exercise: Exercise): void {
   stopTimer()
   exercisePanel.hidden = false
   const exerciseInvitation = document.querySelector<HTMLElement>('#exercise-invitation')
-  const intentions = document.querySelector<HTMLElement>('.intentions')
   if (exerciseInvitation) exerciseInvitation.hidden = true
-  if (intentions) intentions.hidden = true
   exerciseTitle.textContent = exercise.title
   exerciseDescription.textContent = exercise.description
   exerciseDuration.textContent = `${exercise.durationMinutes} min${exercise.durationMinutes === 1 ? '' : 's'}`
@@ -125,7 +131,12 @@ function renderExercise(exercise: Exercise): void {
 }
 
 function chooseExercise(): void {
-  const exercise = selectExercise(exercises, selectedThemes, currentExercise?.id)
+  const selectedCategory = exerciseCategory.value
+  const selectedTheme = selectedCategory === 'thought'
+    ? currentQuote.theme
+    : exercises.find((exercise) => exercise.theme === selectedCategory)?.theme
+  const themes = selectedCategory === 'all' || !selectedTheme ? [] : [selectedTheme]
+  const exercise = selectExercise(exercises, themes, currentExercise?.id)
   renderExercise(exercise)
 }
 
@@ -135,9 +146,7 @@ document.querySelector<HTMLButtonElement>('#dismiss-exercise')!.addEventListener
   stopTimer()
   exercisePanel.hidden = true
   const exerciseInvitation = document.querySelector<HTMLElement>('#exercise-invitation')
-  const intentions = document.querySelector<HTMLElement>('.intentions')
   if (exerciseInvitation) exerciseInvitation.hidden = false
-  if (intentions) intentions.hidden = false
   document.querySelector<HTMLButtonElement>('#give-moment')!.focus()
 })
 
@@ -168,21 +177,6 @@ timerToggle.addEventListener('click', () => {
 
 document.querySelector<HTMLButtonElement>('#timer-reset')!.addEventListener('click', () => {
   if (currentExercise) resetTimer(currentExercise)
-})
-
-const intentionButtons = document.querySelectorAll<HTMLButtonElement>('#intention-list button')
-intentionButtons.forEach((button) => {
-  button.addEventListener('click', () => {
-    intentionButtons.forEach((item) => item.classList.remove('active'))
-    button.classList.add('active')
-    selectedThemes = (button.dataset.themes?.split(',') ?? []) as Theme[]
-    const relevantQuotes = quotes.filter((quote) => selectedThemes.includes(quote.theme))
-    if (relevantQuotes.length) {
-      const quote = relevantQuotes[Math.floor(Math.random() * relevantQuotes.length)]
-      renderQuote(quote)
-    }
-    chooseExercise()
-  })
 })
 
 const reflection = selectRandom(reflections)
