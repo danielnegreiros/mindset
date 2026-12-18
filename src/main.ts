@@ -31,7 +31,7 @@ const timer = document.querySelector<HTMLElement>('#timer')!
 const timerDisplay = document.querySelector<HTMLTimeElement>('#timer-display')!
 const timerToggle = document.querySelector<HTMLButtonElement>('#timer-toggle')!
 
-let currentQuote = selectQuote(quotes)
+let currentQuote = selectRandom(quotes)
 let currentExercise: Exercise | null = null
 let selectedThemes: Theme[] = []
 let timerSeconds = 0
