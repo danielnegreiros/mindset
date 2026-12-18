@@ -96,38 +96,25 @@ blockquote footer span { padding-left: 10px; border-left: 1px solid var(--line);
 }
 .text-button:hover { border-bottom-color: currentColor; }
 
-.exercise-invitation {
-  margin: 86px 0;
-  min-height: 220px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 40px;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-}
-.exercise-invitation h2, .intentions h2, .reflection h2, .favorites h2, .exercise-panel h2 {
+.reflection h2, .favorites h2, .exercise-panel h2 {
   margin: 0;
   font-family: var(--serif);
   font-weight: 400;
   letter-spacing: -.025em;
 }
-.exercise-invitation h2 { font-size: clamp(2rem, 4vw, 3.4rem); }
-.primary-button, .soft-button {
+.soft-button {
   border: 0;
   border-radius: 100px;
   background: var(--forest);
   color: var(--paper);
-  min-height: 56px;
+  min-height: 46px;
   padding: 0 22px 0 28px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 24px;
 }
-.primary-button { flex: 0 0 auto; }
-.button-arrow { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: rgba(255,255,255,.12); }
-.primary-button:hover, .soft-button:hover { background: #1d3027; }
+.soft-button:hover { background: #1d3027; }
 
 .exercise-panel {
   max-width: 960px;
@@ -161,8 +148,6 @@ blockquote footer span { padding-left: 10px; border-left: 1px solid var(--line);
   background: var(--paper);
   color: var(--forest);
 }
-.soft-button { min-height: 46px; }
-
 .reflection { margin: 50px 0 100px; padding: 54px 64px 48px; background: var(--paper); }
 .reflection h2 { max-width: 720px; font-size: clamp(2.1rem, 4vw, 3.2rem); }
 .journal-label { display: block; margin: 36px 0 10px; color: var(--olive); font-size: .78rem; }
@@ -234,18 +219,10 @@ main#top {
   scrollbar-color: var(--line) transparent;
 }
 
-.exercise-invitation {
-  margin: 0;
-}
-
 .exercise-panel {
   margin: 20px auto 20px;
   max-height: calc(100vh - 230px);
   overflow-y: auto;
-}
-
-.intentions {
-  margin: 30px 0 0;
 }
 
 .carousel-controls {
@@ -311,7 +288,6 @@ main#top {
   .daily-thought { min-height: 0; padding-top: 36px; padding-bottom: 28px; }
   blockquote { margin-block: 20px 24px; }
   blockquote p { font-size: clamp(1.8rem, 4vw, 3rem); }
-  .exercise-invitation { min-height: 150px; }
   .reflection { padding-top: 36px; padding-bottom: 36px; }
 }
 

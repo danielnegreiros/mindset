@@ -112,8 +112,6 @@ function renderExercise(exercise: Exercise): void {
   currentExercise = exercise
   stopTimer()
   exercisePanel.hidden = false
-  const exerciseInvitation = document.querySelector<HTMLElement>('#exercise-invitation')
-  if (exerciseInvitation) exerciseInvitation.hidden = true
   exerciseTitle.textContent = exercise.title
   exerciseDescription.textContent = exercise.description
   exerciseDuration.textContent = `${exercise.durationMinutes} min${exercise.durationMinutes === 1 ? '' : 's'}`
@@ -140,15 +138,7 @@ function chooseExercise(): void {
   renderExercise(exercise)
 }
 
-document.querySelector<HTMLButtonElement>('#give-moment')!.addEventListener('click', chooseExercise)
 document.querySelector<HTMLButtonElement>('#another-exercise')!.addEventListener('click', chooseExercise)
-document.querySelector<HTMLButtonElement>('#dismiss-exercise')!.addEventListener('click', () => {
-  stopTimer()
-  exercisePanel.hidden = true
-  const exerciseInvitation = document.querySelector<HTMLElement>('#exercise-invitation')
-  if (exerciseInvitation) exerciseInvitation.hidden = false
-  document.querySelector<HTMLButtonElement>('#give-moment')!.focus()
-})
 
 exerciseFavorite.addEventListener('click', () => {
   if (!currentExercise) return
@@ -280,6 +270,7 @@ document.querySelector<HTMLButtonElement>('#close-favorites')!.addEventListener(
 })
 
 renderQuote(selectRandom(quotes))
+chooseExercise()
 updateSavedCount()
 showSlide(0)
 restartCarouselTimer()

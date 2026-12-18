@@ -96,8 +96,10 @@ author unattributed.
 
 ### 4.2 Give me an exercise
 
-A prominent action such as **"Give me a moment"** should select a small
-activity for the visitor.
+The second carousel slide should immediately show a small activity,
+chosen to continue the current thought's theme when possible. Visitors
+can request **"Another moment"** and choose a category for the next
+activity, without an extra start or dismiss step.
 
 Examples: - Take five minutes to meditate. - Follow a one-minute
 breathing exercise. - Stretch your shoulders and neck. - Step away from
@@ -111,8 +113,7 @@ small space.
 
 Each exercise should include: - A title. - A short description. -
 Estimated duration. - Category or theme. - Simple instructions. - An
-optional reflection question. - A way to start, complete, or dismiss the
-activity.
+optional reflection question. - A way to request another activity.
 
 Some activities can have a simple countdown timer. Others should not
 require a timer.
