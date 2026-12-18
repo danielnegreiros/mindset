@@ -150,20 +150,18 @@ blockquote footer span { padding-left: 10px; border-left: 1px solid var(--line);
 .exercise-footer { display: flex; justify-content: space-between; align-items: end; gap: 24px; border-top: 1px solid var(--line); padding-top: 24px; }
 .exercise-footer p { max-width: 520px; margin: 0; font-family: var(--serif); font-size: 1.16rem; }
 .exercise-actions { display: flex; align-items: center; gap: 14px; }
-.soft-button { min-height: 46px; }
-
-.intentions { margin: 90px 0; }
-.intentions h2 { margin-bottom: 34px; font-size: clamp(2.2rem, 5vw, 3.8rem); }
-.intention-list { display: flex; flex-wrap: wrap; gap: 10px; }
-.intention-list button {
-  min-height: 48px;
+.exercise-next-actions { display: flex; align-items: center; gap: 10px; }
+.exercise-actions select {
+  min-height: 46px;
+  width: 180px;
+  max-width: 45vw;
   border: 1px solid var(--line);
   border-radius: 100px;
-  padding: 0 18px;
-  background: rgba(252,251,247,.45);
-  transition: background .18s ease, color .18s ease;
+  padding: 0 14px;
+  background: var(--paper);
+  color: var(--forest);
 }
-.intention-list button:hover, .intention-list button.active { background: var(--forest); color: var(--paper); }
+.soft-button { min-height: 46px; }
 
 .reflection { margin: 50px 0 100px; padding: 54px 64px 48px; background: var(--paper); }
 .reflection h2 { max-width: 720px; font-size: clamp(2.1rem, 4vw, 3.2rem); }
@@ -314,8 +312,6 @@ main#top {
   blockquote { margin-block: 20px 24px; }
   blockquote p { font-size: clamp(1.8rem, 4vw, 3rem); }
   .exercise-invitation { min-height: 150px; }
-  .intentions { margin-top: 18px; }
-  .intentions h2 { margin-bottom: 18px; }
   .reflection { padding-top: 36px; padding-bottom: 36px; }
 }
 
@@ -328,7 +324,11 @@ main#top {
   .exercise-panel { max-height: 100%; margin: 0 auto; overflow-y: auto; padding: 28px 24px; }
   .exercise-description { margin-bottom: 20px; }
   .instruction-list { margin: 20px 0; }
-  .exercise-footer { align-items: flex-start; }
+  .exercise-footer { align-items: flex-start; flex-direction: column; }
+  .exercise-actions { width: 100%; align-items: stretch; flex-direction: column; gap: 10px; }
+  .exercise-next-actions { min-width: 0; }
+  .exercise-next-actions .soft-button { white-space: nowrap; padding-inline: 12px; font-size: .82rem; }
+  .exercise-next-actions select { min-width: 0; flex: 1; max-width: none; padding-inline: 8px; font-size: .82rem; }
   .favorites { inset: 76px 16px 16px; }
 }
 
@@ -336,7 +336,6 @@ main#top {
   .thought-meta { flex-direction: column; }
   .thought-meta .text-button { align-self: flex-end; }
   blockquote footer span { border-left: 0; padding-left: 0; }
-  .intention-list button { width: 100%; border-radius: 8px; }
   .timer { grid-template-columns: 1fr; text-align: center; }
   .timer-label { padding: 0; }
   .timer time { padding: 0; }
