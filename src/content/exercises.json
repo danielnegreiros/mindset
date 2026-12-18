@@ -5,7 +5,7 @@
     "description": "Give yourself a few minutes without needing to accomplish anything.",
     "durationMinutes": 5,
     "theme": "mindfulness",
-    "instructions": ["Find a comfortable position.", "Let your shoulders soften.", "Notice the natural rhythm of your breathing.", "When attention wanders, gently return to the breath.", "Finish by noticing how you feel."],
+    "instructions": ["Find a comfortable position.", "Notice the natural rhythm of your breathing.", "When attention wanders, gently return.", "Finish by noticing how you feel."],
     "reflectionPrompt": "What did you notice when you slowed down?",
     "hasTimer": true
   },
