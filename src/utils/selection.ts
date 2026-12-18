@@ -14,6 +14,14 @@ export function nextIndex(currentId: string, items: { id: string }[]): number {
   return next
 }
 
+export function selectRandom<T extends { id: string }>(items: T[], previousId?: string): T {
+  if (!items.length) throw new Error('Cannot select from an empty list')
+  const source = items.length > 1 && previousId
+    ? items.filter((item) => item.id !== previousId)
+    : items
+  return source[Math.floor(Math.random() * source.length)]
+}
+
 export function selectExercise(
   exercises: Exercise[],
   themes: Theme[] = [],

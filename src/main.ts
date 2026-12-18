@@ -5,7 +5,7 @@ import quotesData from './content/quotes.json'
 import exercisesData from './content/exercises.json'
 import reflectionsData from './content/reflections.json'
 import type { Exercise, Quote, ReflectionPrompt, Theme } from './types/content'
-import { nextIndex, selectExercise, selectQuote, selectReflection } from './utils/selection'
+import { selectExercise, selectRandom } from './utils/selection'
 import { getFavoriteExercises, getFavoriteQuotes, toggleFavorite } from './utils/storage'
 
 const quotes = quotesData as Quote[]
@@ -71,8 +71,7 @@ quoteFavorite.addEventListener('click', () => {
 })
 
 document.querySelector<HTMLButtonElement>('#another-thought')!.addEventListener('click', () => {
-  const index = nextIndex(currentQuote.id, quotes)
-  renderQuote(quotes[index])
+  renderQuote(selectRandom(quotes, currentQuote.id))
 })
 
 function stopTimer(): void {
@@ -105,6 +104,10 @@ function renderExercise(exercise: Exercise): void {
   currentExercise = exercise
   stopTimer()
   exercisePanel.hidden = false
+  const exerciseInvitation = document.querySelector<HTMLElement>('#exercise-invitation')
+  const intentions = document.querySelector<HTMLElement>('.intentions')
+  if (exerciseInvitation) exerciseInvitation.hidden = true
+  if (intentions) intentions.hidden = true
   exerciseTitle.textContent = exercise.title
   exerciseDescription.textContent = exercise.description
   exerciseDuration.textContent = `${exercise.durationMinutes} min${exercise.durationMinutes === 1 ? '' : 's'}`
@@ -119,8 +122,6 @@ function renderExercise(exercise: Exercise): void {
   timer.hidden = !exercise.hasTimer
   if (exercise.hasTimer) resetTimer(exercise)
   updateExerciseFavorite()
-  const exerciseInvitation = document.querySelector<HTMLElement>('#exercise-invitation')
-  if (exerciseInvitation) exerciseInvitation.hidden = true
 }
 
 function chooseExercise(): void {
@@ -134,7 +135,9 @@ document.querySelector<HTMLButtonElement>('#dismiss-exercise')!.addEventListener
   stopTimer()
   exercisePanel.hidden = true
   const exerciseInvitation = document.querySelector<HTMLElement>('#exercise-invitation')
+  const intentions = document.querySelector<HTMLElement>('.intentions')
   if (exerciseInvitation) exerciseInvitation.hidden = false
+  if (intentions) intentions.hidden = false
   document.querySelector<HTMLButtonElement>('#give-moment')!.focus()
 })
 
@@ -182,7 +185,7 @@ intentionButtons.forEach((button) => {
   })
 })
 
-const reflection = selectReflection(reflections)
+const reflection = selectRandom(reflections)
 document.querySelector<HTMLHeadingElement>('#reflection-title')!.textContent = reflection.text
 
 const favoritesSection = document.querySelector<HTMLElement>('#favorites')!
@@ -282,7 +285,7 @@ document.querySelector<HTMLButtonElement>('#close-favorites')!.addEventListener(
   document.querySelector<HTMLButtonElement>('#favorites-nav')!.focus()
 })
 
-renderQuote(selectQuote(quotes))
+renderQuote(selectRandom(quotes))
 updateSavedCount()
 showSlide(0)
 restartCarouselTimer()
