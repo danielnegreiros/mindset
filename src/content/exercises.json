@@ -1,82 +1,627 @@
+
 [
   {
-    "id": "quiet-breathing",
-    "title": "A quiet moment",
-    "description": "Give yourself a few minutes without needing to accomplish anything.",
+    "id": "permission-to-be",
+    "title": "You are allowed to simply be",
+    "description": "For a few minutes, let go of the idea that you need to become, achieve, or improve anything.",
+    "durationMinutes": 5,
+    "theme": "acceptance",
+    "instructions": [
+      "Find a comfortable place to sit.",
+      "Put aside anything you feel you should be doing.",
+      "Notice that you are here, breathing and existing.",
+      "You do not need to change your thoughts or feelings.",
+      "Allow these few minutes to be enough, exactly as they are."
+    ],
+    "reflectionPrompt": "What was it like to spend time without needing to accomplish anything?",
+    "hasTimer": true
+  },
+  {
+    "id": "nothing-to-fix",
+    "title": "Nothing to fix right now",
+    "description": "Give yourself permission to experience a moment without treating it as a problem to solve.",
+    "durationMinutes": 3,
+    "theme": "acceptance",
+    "instructions": [
+      "Sit quietly and notice how you feel.",
+      "Identify anything you are tempted to fix, change, or improve.",
+      "For these few minutes, leave it alone.",
+      "Remind yourself that not everything requires an immediate response.",
+      "Return to your day without adding another task."
+    ],
+    "reflectionPrompt": "What happens when you stop trying to fix everything?",
+    "hasTimer": true
+  },
+  {
+    "id": "rest-without-guilt",
+    "title": "Rest without earning it",
+    "description": "Remember that rest is a natural part of being alive, not something you must earn.",
+    "durationMinutes": 5,
+    "theme": "self-compassion",
+    "instructions": [
+      "Find somewhere comfortable to sit or lie down.",
+      "Put away anything that reminds you of unfinished tasks.",
+      "Relax your body without trying to accomplish anything.",
+      "If guilt appears, acknowledge it without following it.",
+      "Let yourself rest for these few minutes."
+    ],
+    "reflectionPrompt": "Do you usually feel that you need permission to rest?",
+    "hasTimer": true
+  },
+  {
+    "id": "no-need-to-rush",
+    "title": "There is no need to rush",
+    "description": "Step outside the urgency of the day and remember that not everything needs to happen now.",
+    "durationMinutes": 3,
+    "theme": "mindfulness",
+    "instructions": [
+      "Pause whatever you are doing, if possible.",
+      "Take a comfortable breath.",
+      "Notice how your body responds to the feeling of urgency.",
+      "Remind yourself that the next moment will arrive in its own time.",
+      "Continue at a pace that feels reasonable."
+    ],
+    "reflectionPrompt": "Which things in your day feel urgent but may not actually be?",
+    "hasTimer": true
+  },
+  {
+    "id": "ordinary-is-enough",
+    "title": "An ordinary moment is enough",
+    "description": "Discover the quiet value of an ordinary moment without needing to make it special.",
+    "durationMinutes": 3,
+    "theme": "gratitude",
+    "instructions": [
+      "Look around wherever you are.",
+      "Notice three ordinary things nearby.",
+      "Give each one a moment of attention.",
+      "Resist the temptation to look for something extraordinary.",
+      "Appreciate the simple fact that you are here."
+    ],
+    "reflectionPrompt": "What ordinary part of your life deserves more appreciation?",
+    "hasTimer": false
+  },
+  {
+    "id": "allow-imperfection",
+    "title": "Let things be imperfect",
+    "description": "Practice accepting that life does not need to be perfectly arranged to be meaningful.",
+    "durationMinutes": 4,
+    "theme": "acceptance",
+    "instructions": [
+      "Think of something that feels unfinished or imperfect.",
+      "Notice your desire to make it just right.",
+      "Consider whether perfection is truly necessary.",
+      "Allow the situation to remain imperfect for now.",
+      "Release the expectation that everything must be resolved."
+    ],
+    "reflectionPrompt": "Where could you make more room for imperfection?",
+    "hasTimer": false
+  },
+  {
+    "id": "sit-with-silence",
+    "title": "Sit with silence",
+    "description": "Experience a few minutes without filling every moment with information or entertainment.",
     "durationMinutes": 5,
     "theme": "mindfulness",
-    "instructions": ["Find a comfortable position.", "Notice the natural rhythm of your breathing.", "When attention wanders, gently return.", "Finish by noticing how you feel."],
-    "reflectionPrompt": "What did you notice when you slowed down?",
+    "instructions": [
+      "Put away your phone and other distractions.",
+      "Sit comfortably in a quiet place.",
+      "Notice the sounds that are already around you.",
+      "Allow silence without trying to fill it.",
+      "When thoughts appear, let them come and go."
+    ],
+    "reflectionPrompt": "What did you notice when you stopped filling the silence?",
     "hasTimer": true
   },
   {
-    "id": "three-breaths",
-    "title": "Three unhurried breaths",
-    "description": "Create a brief pocket of ease when the day feels too fast.",
-    "durationMinutes": 1,
-    "theme": "mindfulness",
-    "instructions": ["Relax your jaw and hands.", "Take one slow breath in, and let it out gently.", "Repeat twice more, without forcing a deep breath.", "Return to the next task carrying less rush."],
-    "reflectionPrompt": "Did any part of you become softer?",
-    "hasTimer": true
-  },
-  {
-    "id": "circle-of-control",
-    "title": "What is mine to hold?",
-    "description": "Separate what is within your influence from what is not.",
-    "durationMinutes": 3,
-    "theme": "stoicism",
-    "instructions": ["Write down one concern on your mind.", "Divide the page into two areas: can influence and cannot control.", "Place each part of the concern in one area.", "Choose one small action in the first area."],
-    "reflectionPrompt": "What becomes lighter when you stop carrying the whole concern?",
-    "hasTimer": false
-  },
-  {
-    "id": "three-good-things",
-    "title": "Three ordinary appreciations",
-    "description": "Notice three things that went quietly well.",
-    "durationMinutes": 2,
-    "theme": "gratitude",
-    "instructions": ["Look back over today, however briefly.", "Name three ordinary things you appreciate.", "For one of them, notice why it mattered.", "No moment is too small."],
-    "reflectionPrompt": "What would have been easy to miss?",
-    "hasTimer": false
-  },
-  {
-    "id": "shoulder-reset",
-    "title": "A shoulder and neck reset",
-    "description": "Release some of the posture the day has left in your body.",
-    "durationMinutes": 3,
-    "theme": "movement",
-    "instructions": ["Sit or stand comfortably.", "Roll each shoulder slowly backward three times.", "Turn your head gently left and right.", "Lengthen the back of your neck.", "Stop at the edge of comfort, never pain."],
-    "reflectionPrompt": "What felt different after moving slowly?",
-    "hasTimer": true
-  },
-  {
-    "id": "window-look",
-    "title": "Look beyond the screen",
-    "description": "Let your attention widen into the distance.",
-    "durationMinutes": 2,
-    "theme": "nature",
-    "instructions": ["Look away from the screen.", "Find the nearest window or doorway.", "Notice the farthest thing you can see.", "Trace the sky, a tree, or a change of light.", "Return gently."],
-    "reflectionPrompt": "What did the wider view make possible?",
-    "hasTimer": false
-  },
-  {
-    "id": "kind-self-note",
-    "title": "Write as a friend",
-    "description": "Offer yourself the tone you would give someone you care about.",
+    "id": "nothing-to-prove",
+    "title": "You have nothing to prove",
+    "description": "Take a break from measuring your worth through achievement, recognition, or comparison.",
     "durationMinutes": 4,
     "theme": "self-compassion",
-    "instructions": ["Write down one difficulty you are carrying.", "Imagine a wise, kind friend responding to you.", "Write what they might say.", "Notice whether you can let even one sentence be true for yourself."],
-    "reflectionPrompt": "What changes when kindness is included?",
+    "instructions": [
+      "Sit quietly and take a comfortable breath.",
+      "Notice any expectations you place on yourself.",
+      "Consider how often you measure yourself against others.",
+      "Remind yourself that your worth is not a performance.",
+      "Allow yourself to exist without needing validation."
+    ],
+    "reflectionPrompt": "What would change if you no longer felt the need to prove yourself?",
+    "hasTimer": true
+  },
+  {
+    "id": "watch-the-clouds",
+    "title": "Watch the clouds pass",
+    "description": "Observe the changing sky as a reminder that everything moves and changes.",
+    "durationMinutes": 5,
+    "theme": "nature",
+    "instructions": [
+      "Find a place where you can see the sky.",
+      "Look at the clouds, light, or movement above you.",
+      "Notice how slowly or quickly things change.",
+      "Let your thoughts come and go in the same way.",
+      "Stay with the experience without needing to interpret it."
+    ],
+    "reflectionPrompt": "What becomes easier when you remember that things change?",
+    "hasTimer": true
+  },
+  {
+    "id": "the-uncontrollable",
+    "title": "Release what is not yours to control",
+    "description": "Practice distinguishing your responsibilities from things that simply do not belong to your control.",
+    "durationMinutes": 4,
+    "theme": "stoicism",
+    "instructions": [
+      "Think of something currently causing you frustration.",
+      "Identify which parts depend on your choices.",
+      "Identify which parts depend on other people or circumstances.",
+      "Choose to focus your attention on your own actions.",
+      "Let the remaining uncertainty exist without fighting it."
+    ],
+    "reflectionPrompt": "What are you carrying that was never yours to control?",
     "hasTimer": false
   },
   {
-    "id": "one-thing",
-    "title": "One clear next thing",
-    "description": "Reduce a crowded day to one manageable action.",
+    "id": "the-first-thought",
+    "title": "Question your first thought",
+    "description": "Create some distance between an initial reaction and the judgment that follows.",
+    "durationMinutes": 4,
+    "theme": "stoicism",
+    "instructions": [
+      "Recall something that recently upset you.",
+      "Write down your immediate interpretation of the event.",
+      "Ask yourself whether this interpretation is the only possible one.",
+      "Consider a more balanced explanation.",
+      "Remember that an impression does not have to become a conclusion."
+    ],
+    "reflectionPrompt": "How might your interpretation have influenced your feelings?",
+    "hasTimer": false
+  },
+  {
+    "id": "evening-review",
+    "title": "An evening review",
+    "description": "Reflect on your day with honesty, curiosity, and without unnecessary self-judgment.",
+    "durationMinutes": 5,
+    "theme": "stoicism",
+    "instructions": [
+      "Recall the events of your day.",
+      "Think of one thing you handled well.",
+      "Consider one moment you could approach differently next time.",
+      "Acknowledge what was outside your control.",
+      "Let the day end without carrying every detail into tomorrow."
+    ],
+    "reflectionPrompt": "What did today teach you about the person you are becoming?",
+    "hasTimer": true
+  },
+  {
+    "id": "negative-visualization",
+    "title": "Appreciate what is here",
+    "description": "Briefly imagine life without something you usually take for granted, then return to appreciate its presence.",
+    "durationMinutes": 4,
+    "theme": "stoicism",
+    "instructions": [
+      "Think of someone, something, or an experience important to you.",
+      "Consider, gently and briefly, that it is not guaranteed to last forever.",
+      "Return your attention to the fact that it is part of your life today.",
+      "Notice the gratitude that may arise.",
+      "Avoid dwelling on fear or loss; let appreciation be the purpose."
+    ],
+    "reflectionPrompt": "What in your life have you become so accustomed to that you rarely appreciate it?",
+    "hasTimer": false
+  },
+  {
+    "id": "virtue-of-the-day",
+    "title": "Choose how you want to show up",
+    "description": "Consider which quality you would like to bring into your interactions today.",
     "durationMinutes": 3,
+    "theme": "stoicism",
+    "instructions": [
+      "Think about the day ahead.",
+      "Choose one quality: patience, courage, fairness, or wisdom.",
+      "Consider what this quality would look like in an ordinary situation.",
+      "Imagine one opportunity to practice it.",
+      "Carry this intention into your day."
+    ],
+    "reflectionPrompt": "Which quality would make the greatest difference in how you live today?",
+    "hasTimer": false
+  },
+  {
+    "id": "before-reacting",
+    "title": "Pause before reacting",
+    "description": "Practice creating a little space between what happens and what you choose to do.",
+    "durationMinutes": 2,
+    "theme": "stoicism",
+    "instructions": [
+      "Recall a situation that tends to provoke a strong reaction.",
+      "Imagine encountering it again.",
+      "Pause before responding.",
+      "Consider what response would reflect your values rather than your immediate emotion.",
+      "Remember that you can choose how to act even when you cannot choose what happens."
+    ],
+    "reflectionPrompt": "What kind of response would you be proud of in a difficult moment?",
+    "hasTimer": false
+  },
+  {
+    "id": "enough-for-today",
+    "title": "Today was enough",
+    "description": "End the day by acknowledging that your efforts do not need to be perfect to be meaningful.",
+    "durationMinutes": 3,
+    "theme": "self-compassion",
+    "instructions": [
+      "Take a moment to stop working.",
+      "Think of what you managed to do today.",
+      "Acknowledge the things that remained unfinished.",
+      "Remind yourself that a day is not measured only by its productivity.",
+      "Allow yourself to close the day."
+    ],
+    "reflectionPrompt": "Can you accept today's efforts without demanding more from yourself?",
+    "hasTimer": true
+  },
+  {
+    "id": "walk-without-destination",
+    "title": "Walk without a destination",
+    "description": "Rediscover the simple pleasure of moving without needing to get somewhere.",
+    "durationMinutes": 10,
+    "theme": "nature",
+    "instructions": [
+      "Choose a safe and pleasant place to walk.",
+      "Leave your phone in your pocket.",
+      "Walk at a comfortable pace without tracking distance.",
+      "Notice the surroundings, sounds, and sensations.",
+      "Allow yourself to turn around whenever you feel ready."
+    ],
+    "reflectionPrompt": "How did it feel to walk without having a destination?",
+    "hasTimer": false
+  },
+  {
+    "id": "listen-fully",
+    "title": "Listen without preparing a reply",
+    "description": "Give someone your complete attention instead of thinking about what you will say next.",
+    "durationMinutes": 5,
+    "theme": "compassion",
+    "instructions": [
+      "Think of someone you will speak with today.",
+      "Decide to listen without interrupting.",
+      "Notice their words, expressions, and feelings.",
+      "Resist the urge to immediately offer advice.",
+      "Respond only after you have genuinely understood."
+    ],
+    "reflectionPrompt": "How often do you listen to understand rather than to respond?",
+    "hasTimer": false
+  },
+  {
+    "id": "small-act-of-kindness",
+    "title": "A small act of kindness",
+    "description": "Make someone's day a little easier without expecting recognition or reward.",
+    "durationMinutes": 5,
+    "theme": "compassion",
+    "instructions": [
+      "Think of someone who might appreciate a little kindness.",
+      "Consider what would genuinely help them.",
+      "Choose a small and realistic gesture.",
+      "Offer it without expecting anything in return.",
+      "Let the act be enough on its own."
+    ],
+    "reflectionPrompt": "How does giving without expecting something in return feel?",
+    "hasTimer": false
+  },
+  {
+    "id": "forgive-yourself",
+    "title": "Give yourself some grace",
+    "description": "Look at a past mistake with honesty while leaving room for human imperfection.",
+    "durationMinutes": 5,
+    "theme": "self-compassion",
+    "instructions": [
+      "Think of something you still criticize yourself for.",
+      "Acknowledge what happened without making excuses.",
+      "Consider what you have learned since then.",
+      "Imagine offering a friend the same judgment you offer yourself.",
+      "Allow yourself to move forward without denying the past."
+    ],
+    "reflectionPrompt": "What would it mean to take responsibility without continuing to punish yourself?",
+    "hasTimer": false
+  },
+  {
+    "id": "less-comparison",
+    "title": "Return to your own path",
+    "description": "Step away from measuring your life against someone else's progress.",
+    "durationMinutes": 4,
+    "theme": "contentment",
+    "instructions": [
+      "Notice whether you have recently compared yourself with someone.",
+      "Consider what you actually know about their circumstances.",
+      "Remember that you are seeing only part of their story.",
+      "Return your attention to what matters in your own life.",
+      "Let someone else's progress exist without making it a judgment about yours."
+    ],
+    "reflectionPrompt": "What would you appreciate more if you stopped comparing it with someone else's life?",
+    "hasTimer": false
+  },
+  {
+    "id": "one-thing-at-a-time",
+    "title": "One thing at a time",
+    "description": "Give your attention to a single activity instead of dividing yourself among many things.",
+    "durationMinutes": 5,
     "theme": "focus",
-    "instructions": ["Write down everything competing for your attention.", "Choose one action that would make the next few minutes easier.", "Clear only the small amount of space it needs.", "Give that action three quiet minutes."],
-    "reflectionPrompt": "What became possible after the rest got quieter?",
+    "instructions": [
+      "Choose one small activity.",
+      "Put away unrelated distractions.",
+      "Give the activity your complete attention.",
+      "When your mind jumps elsewhere, gently return.",
+      "Finish without immediately moving to the next thing."
+    ],
+    "reflectionPrompt": "What changed when you gave one thing your full attention?",
+    "hasTimer": true
+  },
+  {
+    "id": "the-art-of-enough",
+    "title": "Recognize when enough is enough",
+    "description": "Consider where the pursuit of more may be preventing you from appreciating what you already have.",
+    "durationMinutes": 4,
+    "theme": "simplicity",
+    "instructions": [
+      "Think about an area where you are always seeking more.",
+      "Ask yourself what enough would look like.",
+      "Notice whether the desire comes from genuine need or comparison.",
+      "Consider what you already have that serves you well.",
+      "Allow yourself to appreciate it without immediately wanting something else."
+    ],
+    "reflectionPrompt": "Where in your life could enough be a satisfying answer?",
+    "hasTimer": false
+  },
+  {
+    "id": "digital-silence",
+    "title": "A little time offline",
+    "description": "Give your mind a break from the constant stream of notifications and information.",
+    "durationMinutes": 10,
+    "theme": "simplicity",
+    "instructions": [
+      "Put your phone on silent or away from reach.",
+      "Avoid checking messages or social media.",
+      "Choose something simple to do, or do nothing at all.",
+      "Notice the urge to check your device.",
+      "Let the urge pass without acting on it."
+    ],
+    "reflectionPrompt": "What did you gain from stepping away from the constant stream of information?",
+    "hasTimer": true
+  },
+  {
+    "id": "accept-the-unknown",
+    "title": "Make room for uncertainty",
+    "description": "Practice being comfortable with questions that do not have immediate answers.",
+    "durationMinutes": 4,
+    "theme": "acceptance",
+    "instructions": [
+      "Identify something about the future that feels uncertain.",
+      "Notice your desire to predict or control the outcome.",
+      "Acknowledge that not knowing is part of being human.",
+      "Focus on what you can reasonably do today.",
+      "Allow the remaining questions to stay unanswered for now."
+    ],
+    "reflectionPrompt": "What would become easier if you did not need to know everything in advance?",
+    "hasTimer": false
+  },
+  {
+    "id": "nature-without-purpose",
+    "title": "Spend time with nature",
+    "description": "Experience nature without photographing, collecting, or turning the moment into an achievement.",
+    "durationMinutes": 5,
+    "theme": "nature",
+    "instructions": [
+      "Find a tree, plant, garden, or outdoor space.",
+      "Observe its colors, textures, and movement.",
+      "Notice the details you would normally overlook.",
+      "Avoid taking a photograph or trying to capture the moment.",
+      "Simply experience being there."
+    ],
+    "reflectionPrompt": "What did you notice when you experienced nature without trying to capture it?",
+    "hasTimer": false
+  },
+  {
+    "id": "the-flow-of-water",
+    "title": "Observe the flow",
+    "description": "Use the movement of water as an invitation to practice flexibility and acceptance.",
+    "durationMinutes": 4,
+    "theme": "taoism",
+    "instructions": [
+      "Find a stream, fountain, river, or even running water.",
+      "Observe how it moves around obstacles.",
+      "Notice how it continues without forcing its way.",
+      "Consider where flexibility might serve you better than resistance.",
+      "Return to your day with a little more openness."
+    ],
+    "reflectionPrompt": "Where could you approach a challenge with greater flexibility?",
+    "hasTimer": false
+  },
+  {
+    "id": "beginner-eyes",
+    "title": "See something as if for the first time",
+    "description": "Look at something familiar with the curiosity of someone encountering it for the first time.",
+    "durationMinutes": 3,
+    "theme": "zen",
+    "instructions": [
+      "Choose an ordinary object nearby.",
+      "Look at it as if you have never seen it before.",
+      "Notice its shape, texture, color, and details.",
+      "Set aside what you already know about it.",
+      "Allow curiosity to replace familiarity."
+    ],
+    "reflectionPrompt": "What did you discover in something you thought you already knew?",
+    "hasTimer": false
+  },
+  {
+    "id": "release-the-day",
+    "title": "Leave today where it belongs",
+    "description": "Create a gentle boundary between today's experiences and the rest you need now.",
+    "durationMinutes": 4,
+    "theme": "letting-go",
+    "instructions": [
+      "Sit somewhere quiet at the end of the day.",
+      "Recall the moments that occupied your thoughts.",
+      "Identify anything you cannot resolve tonight.",
+      "Remind yourself that tomorrow can have its own attention.",
+      "Allow the day to come to a close."
+    ],
+    "reflectionPrompt": "What can you leave behind tonight instead of carrying into tomorrow?",
+    "hasTimer": true
+  },
+  {
+    "id": "feel-without-fixing",
+    "title": "Feel without fixing",
+    "description": "Allow an emotion to be present without immediately trying to change or explain it.",
+    "durationMinutes": 4,
+    "theme": "emotional-awareness",
+    "instructions": [
+      "Pause and notice what emotion is present.",
+      "Give it a simple name if possible.",
+      "Notice how it feels in your body.",
+      "Avoid judging the emotion as good or bad.",
+      "Let it exist without demanding that it disappear."
+    ],
+    "reflectionPrompt": "What changes when you allow an emotion instead of fighting it?",
+    "hasTimer": true
+  },
+  {
+    "id": "small-wonder",
+    "title": "Find something wonderful",
+    "description": "Look for a small detail that reminds you there is still beauty in ordinary life.",
+    "durationMinutes": 3,
+    "theme": "gratitude",
+    "instructions": [
+      "Look around your immediate surroundings.",
+      "Find something that catches your attention.",
+      "Notice its details for a few moments.",
+      "Consider why you find it interesting or beautiful.",
+      "Let yourself appreciate it without needing to explain why."
+    ],
+    "reflectionPrompt": "What small detail made you pause today?",
+    "hasTimer": false
+  },
+  {
+    "id": "the-next-kind-thing",
+    "title": "Choose the kinder response",
+    "description": "When faced with a small frustration, consider responding with patience instead of irritation.",
+    "durationMinutes": 3,
+    "theme": "compassion",
+    "instructions": [
+      "Recall a recent moment of irritation.",
+      "Consider how you responded.",
+      "Imagine how patience might have changed the interaction.",
+      "Choose one situation where you can practice kindness today.",
+      "Remember that kindness can coexist with healthy boundaries."
+    ],
+    "reflectionPrompt": "Where could patience make your relationships a little easier?",
+    "hasTimer": false
+  },
+  {
+    "id": "enjoy-without-capturing",
+    "title": "Enjoy without capturing",
+    "description": "Experience a pleasant moment without immediately turning it into a photograph or something to share.",
+    "durationMinutes": 3,
+    "theme": "mindfulness",
+    "instructions": [
+      "Notice something pleasant happening around you.",
+      "Resist the urge to reach for your phone.",
+      "Look carefully and take in the experience.",
+      "Notice the sounds, colors, and feelings.",
+      "Allow the moment to belong only to you."
+    ],
+    "reflectionPrompt": "Does an experience need to be recorded to be meaningful?",
+    "hasTimer": false
+  },
+  {
+    "id": "the-weight-of-words",
+    "title": "Choose your words carefully",
+    "description": "Reflect on how the words you use can influence your own experience and the people around you.",
+    "durationMinutes": 4,
+    "theme": "wisdom",
+    "instructions": [
+      "Recall a recent conversation.",
+      "Think about the words you chose.",
+      "Consider whether they were necessary, truthful, and kind.",
+      "Identify one thing you might express differently next time.",
+      "Carry the intention to speak with greater awareness."
+    ],
+    "reflectionPrompt": "How could more thoughtful words change your everyday interactions?",
+    "hasTimer": false
+  },
+  {
+    "id": "the-long-view",
+    "title": "Take the longer view",
+    "description": "Step back from a current frustration and consider its place in the larger picture of your life.",
+    "durationMinutes": 4,
+    "theme": "stoicism",
+    "instructions": [
+      "Think about something that is currently bothering you.",
+      "Imagine looking back at it one year from now.",
+      "Consider what will likely matter and what may fade.",
+      "Identify any lesson or action worth keeping.",
+      "Allow the rest to become a little smaller."
+    ],
+    "reflectionPrompt": "Will this matter as much as it feels like it matters today?",
+    "hasTimer": false
+  },
+  {
+    "id": "no-perfect-day",
+    "title": "Let today be an ordinary day",
+    "description": "Release the expectation that every day must be memorable, exciting, or productive.",
+    "durationMinutes": 3,
+    "theme": "contentment",
+    "instructions": [
+      "Think about the expectations you have for today.",
+      "Notice whether you are demanding a perfect experience.",
+      "Consider that an ordinary day can still be a good day.",
+      "Let go of the need to make every moment meaningful.",
+      "Allow today to unfold naturally."
+    ],
+    "reflectionPrompt": "Can you appreciate a day without needing it to be exceptional?",
+    "hasTimer": true
+  },
+  {
+    "id": "one-thing-to-release",
+    "title": "Put one burden down",
+    "description": "Identify one unnecessary expectation, worry, or obligation you can stop carrying for now.",
+    "durationMinutes": 4,
+    "theme": "letting-go",
+    "instructions": [
+      "Write down something that has been weighing on your mind.",
+      "Ask whether it genuinely requires your attention right now.",
+      "Consider whether it is yours to solve.",
+      "Choose one burden you can temporarily set aside.",
+      "Take a comfortable breath and allow yourself some space."
+    ],
+    "reflectionPrompt": "What became lighter when you decided not to carry everything at once?",
+    "hasTimer": false
+  },
+  {
+    "id": "the-gift-of-ordinary-people",
+    "title": "Appreciate the people around you",
+    "description": "Notice the quiet ways people contribute to your everyday life.",
+    "durationMinutes": 4,
+    "theme": "gratitude",
+    "instructions": [
+      "Think of someone you encounter regularly.",
+      "Consider a small thing they do that you usually overlook.",
+      "Recognize the effort or kindness behind it.",
+      "Think of a simple way to express appreciation.",
+      "Carry that awareness into your next interaction."
+    ],
+    "reflectionPrompt": "Who makes your ordinary days a little better without receiving much recognition?",
+    "hasTimer": false
+  },
+  {
+    "id": "a-moment-with-yourself",
+    "title": "Enjoy your own company",
+    "description": "Spend a few quiet minutes with yourself without needing company, entertainment, or distraction.",
+    "durationMinutes": 5,
+    "theme": "self-discovery",
+    "instructions": [
+      "Find a comfortable and peaceful place.",
+      "Put away distractions.",
+      "Notice your thoughts without trying to organize them.",
+      "Allow yourself to be comfortable in your own company.",
+      "Finish without needing to reach any conclusion."
+    ],
+    "reflectionPrompt": "How comfortable are you with simply spending time with yourself?",
     "hasTimer": true
   }
 ]

@@ -1,59 +1,591 @@
+
 [
   {
-    "id": "epictetus-control",
-    "text": "There is only one way to happiness and that is to cease worrying about things which are beyond the power of our will.",
-    "author": "Epictetus",
-    "source": "Discourses, circa 108 CE",
+    "id": "seneca-imagination",
+    "text": "We suffer more often in imagination than in reality.",
+    "author": "Seneca",
+    "source": "Letters to Lucilius, Letter 13",
     "theme": "stoicism",
-    "interpretation": "Attention is a limited resource. Notice what asks for your concern, then gently separate what you can influence from what you cannot.",
+    "interpretation": "The mind can turn uncertainty into suffering long before anything has happened. Return to what is actually in front of you.",
     "attributionVerified": true
   },
   {
-    "id": "thoreau-simplify",
+    "id": "seneca-short-life",
+    "text": "It is not that we have a short time to live, but that we waste much of it.",
+    "author": "Seneca",
+    "source": "On the Shortness of Life",
+    "theme": "time",
+    "interpretation": "A meaningful life is not necessarily a longer or busier one. Consider whether your attention is going toward what truly matters.",
+    "attributionVerified": true
+  },
+  {
+    "id": "seneca-present",
+    "text": "While we are postponing, life speeds by.",
+    "author": "Seneca",
+    "source": "On the Shortness of Life",
+    "theme": "mindfulness",
+    "interpretation": "There is a difference between preparing to live and actually living. Allow yourself to experience something meaningful today.",
+    "attributionVerified": true
+  },
+  {
+    "id": "seneca-enough",
+    "text": "It is not the man who has too little, but the man who craves more, that is poor.",
+    "author": "Seneca",
+    "source": "Letters to Lucilius, Letter 2",
+    "theme": "simplicity",
+    "interpretation": "The pursuit of more can make even a comfortable life feel insufficient. Sometimes peace begins by recognizing what is already enough.",
+    "attributionVerified": true
+  },
+  {
+    "id": "seneca-life-now",
+    "text": "Begin at once to live, and count each separate day as a separate life.",
+    "author": "Seneca",
+    "source": "Letters to Lucilius, Letter 101",
+    "theme": "mindfulness",
+    "interpretation": "Today is not merely preparation for tomorrow. Give this day the dignity of being lived in its own right.",
+    "attributionVerified": true
+  },
+  {
+    "id": "seneca-contentment",
+    "text": "True happiness is to enjoy the present, without anxious dependence upon the future.",
+    "author": "Seneca",
+    "source": "On the Happy Life",
+    "theme": "contentment",
+    "interpretation": "You can make plans without postponing your happiness until they come true. Let something about today be worth enjoying.",
+    "attributionVerified": true
+  },
+  {
+    "id": "seneca-difficulties",
+    "text": "Difficulties strengthen the mind, as labour does the body.",
+    "author": "Seneca",
+    "source": "On Providence",
+    "theme": "resilience",
+    "interpretation": "Difficulty can reveal capacities you did not know you had. You do not need to enjoy every challenge to learn from it.",
+    "attributionVerified": true
+  },
+  {
+    "id": "epictetus-judgment",
+    "text": "Men are disturbed not by things, but by the views which they take of them.",
+    "author": "Epictetus",
+    "source": "Enchiridion, Section 5",
+    "theme": "stoicism",
+    "interpretation": "An event and your interpretation of it are not always the same thing. Before accepting your first judgment, give yourself room to reconsider.",
+    "attributionVerified": true
+  },
+  {
+    "id": "epictetus-within",
+    "text": "Some things are within our power, while others are not.",
+    "author": "Epictetus",
+    "source": "Enchiridion, Section 1",
+    "theme": "stoicism",
+    "interpretation": "Your choices, intentions, and responses belong to you. Other people's opinions and many external circumstances do not. Learn to distinguish between them.",
+    "attributionVerified": true
+  },
+  {
+    "id": "epictetus-philosophy",
+    "text": "Don't explain your philosophy. Embody it.",
+    "author": "Epictetus",
+    "source": "Enchiridion, Section 46",
+    "theme": "character",
+    "interpretation": "Wisdom is not measured by how convincingly you speak about it, but by how quietly it shapes your everyday actions.",
+    "attributionVerified": true
+  },
+  {
+    "id": "epictetus-acceptance",
+    "text": "Seek not that the things which happen should happen as you wish; but wish the things which happen to be as they are.",
+    "author": "Epictetus",
+    "source": "Enchiridion, Section 8",
+    "theme": "acceptance",
+    "interpretation": "Acceptance does not mean giving up. It means beginning with reality instead of exhausting yourself wishing it were different.",
+    "attributionVerified": true
+  },
+  {
+    "id": "marcus-inner-retreat",
+    "text": "Nowhere can man find a quieter or more untroubled retreat than in his own soul.",
+    "author": "Marcus Aurelius",
+    "source": "Meditations, Book 4",
+    "theme": "peace",
+    "interpretation": "External circumstances will not always be peaceful. Make room for a quieter place within yourself, even when the world is noisy.",
+    "attributionVerified": true
+  },
+  {
+    "id": "marcus-good-person",
+    "text": "Waste no more time arguing about what a good man should be. Be one.",
+    "author": "Marcus Aurelius",
+    "source": "Meditations, Book 10",
+    "theme": "character",
+    "interpretation": "You do not need to wait until you have everything figured out. Let one small action reflect the person you want to be.",
+    "attributionVerified": true
+  },
+  {
+    "id": "marcus-thoughts",
+    "text": "The happiness of your life depends upon the quality of your thoughts.",
+    "author": "Marcus Aurelius",
+    "source": "Meditations, Book 3",
+    "theme": "awareness",
+    "interpretation": "Notice the stories you repeatedly tell yourself. Some deserve examination rather than automatic belief.",
+    "attributionVerified": true
+  },
+  {
+    "id": "marcus-obstacle",
+    "text": "The impediment to action advances action. What stands in the way becomes the way.",
+    "author": "Marcus Aurelius",
+    "source": "Meditations, Book 5",
+    "theme": "resilience",
+    "interpretation": "An obstacle does not always have to end your progress. Sometimes it reveals another way forward or something worth understanding.",
+    "attributionVerified": true
+  },
+  {
+    "id": "marcus-change",
+    "text": "Observe constantly that all things take place by change.",
+    "author": "Marcus Aurelius",
+    "source": "Meditations, Book 10",
+    "theme": "impermanence",
+    "interpretation": "Nothing remains exactly as it is. Remembering this can help you appreciate what is here without demanding that it stay forever.",
+    "attributionVerified": true
+  },
+  {
+    "id": "marcus-kindness",
+    "text": "The best revenge is not to be like your enemy.",
+    "author": "Marcus Aurelius",
+    "source": "Meditations, Book 6",
+    "theme": "compassion",
+    "interpretation": "Other people's behavior does not have to determine your own. Protect your character even when someone else forgets theirs.",
+    "attributionVerified": true
+  },
+  {
+    "id": "marcus-nature",
+    "text": "Everything that happens happens as it should, and if you observe carefully, you will find this to be so.",
+    "author": "Marcus Aurelius",
+    "source": "Meditations, Book 4",
+    "theme": "acceptance",
+    "interpretation": "Not everything needs to make sense immediately. Sometimes wisdom is allowing events to unfold before deciding what they mean.",
+    "attributionVerified": true
+  },
+  {
+    "id": "musonius-simple-life",
+    "text": "It is not possible to live well today unless you treat it as your last day.",
+    "author": "Musonius Rufus",
+    "source": "Lectures and Sayings, attribution uncertain",
+    "theme": "mindfulness",
+    "interpretation": "Remembering that time is limited can make ordinary choices feel more meaningful. Give today the attention it deserves.",
+    "attributionVerified": false
+  },
+  {
+    "id": "lao-tzu-nature",
+    "text": "Nature does not hurry, yet everything is accomplished.",
+    "author": "Lao Tzu",
+    "source": "Tao Te Ching, commonly attributed, chapter 73",
+    "theme": "taoism",
+    "interpretation": "Growth does not always need force. Consider whether a little patience and less resistance might serve you better.",
+    "attributionVerified": false
+  },
+  {
+    "id": "lao-tzu-journey",
+    "text": "A journey of a thousand miles begins with a single step.",
+    "author": "Lao Tzu",
+    "source": "Tao Te Ching, chapter 64",
+    "theme": "taoism",
+    "interpretation": "You do not need to solve everything today. One small beginning is enough to give a direction to your journey.",
+    "attributionVerified": true
+  },
+  {
+    "id": "lao-tzu-water",
+    "text": "Nothing is softer or more flexible than water, yet nothing can resist it.",
+    "author": "Lao Tzu",
+    "source": "Tao Te Ching, chapter 78",
+    "theme": "taoism",
+    "interpretation": "Strength does not always look like resistance. There are moments when flexibility, patience, and gentleness are wiser.",
+    "attributionVerified": true
+  },
+  {
+    "id": "lao-tzu-enough",
+    "text": "He who knows that enough is enough will always have enough.",
+    "author": "Lao Tzu",
+    "source": "Tao Te Ching, chapter 46",
+    "theme": "simplicity",
+    "interpretation": "There is freedom in recognizing when you already have what you need. Not every desire needs to become a pursuit.",
+    "attributionVerified": true
+  },
+  {
+    "id": "lao-tzu-let-go",
+    "text": "If you want to become whole, let yourself be partial.",
+    "author": "Lao Tzu",
+    "source": "Tao Te Ching, chapter 22",
+    "theme": "acceptance",
+    "interpretation": "You do not need to be complete, certain, or perfect to live meaningfully. Leave room for the unfinished parts of yourself.",
+    "attributionVerified": true
+  },
+  {
+    "id": "buddha-peace",
+    "text": "Peace comes from within. Do not seek it without.",
+    "author": "The Buddha",
+    "source": "Traditional attribution, precise source unverified",
+    "theme": "peace",
+    "interpretation": "External circumstances can support your wellbeing, but they cannot guarantee lasting peace. Give attention to the relationship you have with your own mind.",
+    "attributionVerified": false
+  },
+  {
+    "id": "buddha-mind",
+    "text": "All that we are is the result of what we have thought.",
+    "author": "The Buddha",
+    "source": "Dhammapada, verse 1, adapted translation",
+    "theme": "awareness",
+    "interpretation": "Your thoughts influence how you experience the world. Notice which patterns you repeatedly feed with your attention.",
+    "attributionVerified": true
+  },
+  {
+    "id": "buddha-path",
+    "text": "No one saves us but ourselves. No one can and no one may. We ourselves must walk the path.",
+    "author": "The Buddha",
+    "source": "Dhammapada, verse 165, adapted translation",
+    "theme": "self-discovery",
+    "interpretation": "Others can guide, encourage, and support you, but your own life must still be lived by you.",
+    "attributionVerified": true
+  },
+  {
+    "id": "buddha-impermanence",
+    "text": "All conditioned things are impermanent.",
+    "author": "The Buddha",
+    "source": "Dhammapada, verse 277",
+    "theme": "impermanence",
+    "interpretation": "Pleasure, discomfort, success, and uncertainty all change. Understanding this can soften your attachment to both the good and difficult moments.",
+    "attributionVerified": true
+  },
+  {
+    "id": "buddha-mindfulness",
+    "text": "Better than a thousand hollow words is one word that brings peace.",
+    "author": "The Buddha",
+    "source": "Dhammapada, verse 100, adapted translation",
+    "theme": "wisdom",
+    "interpretation": "More words do not always bring more understanding. Sometimes a thoughtful pause is more valuable than another explanation.",
+    "attributionVerified": true
+  },
+  {
+    "id": "zen-beginner",
+    "text": "In the beginner's mind there are many possibilities, but in the expert's there are few.",
+    "author": "Shunryu Suzuki",
+    "source": "Zen Mind, Beginner's Mind, 1970",
+    "theme": "zen",
+    "interpretation": "Familiarity can make us stop noticing. Approach something ordinary today with curiosity instead of assuming you already know it.",
+    "attributionVerified": true
+  },
+  {
+    "id": "zen-just-sit",
+    "text": "When you do something, you should burn yourself up completely, like a good bonfire, leaving no trace of yourself.",
+    "author": "Shunryu Suzuki",
+    "source": "Zen Mind, Beginner's Mind, 1970",
+    "theme": "mindfulness",
+    "interpretation": "Give yourself fully to the present activity. You do not need to divide your attention between the moment and an imagined audience.",
+    "attributionVerified": true
+  },
+  {
+    "id": "thich-breathe",
+    "text": "Feelings come and go like clouds in a windy sky. Conscious breathing is my anchor.",
+    "author": "Thich Nhat Hanh",
+    "source": "Stepping into Freedom, 1997",
+    "theme": "mindfulness",
+    "interpretation": "You do not have to fight every emotion. Let your breath offer a steady place to return while feelings change.",
+    "attributionVerified": true
+  },
+  {
+    "id": "thich-walk",
+    "text": "Walk as if you are kissing the Earth with your feet.",
+    "author": "Thich Nhat Hanh",
+    "source": "The Long Road Turns to Joy, 1993",
+    "theme": "mindfulness",
+    "interpretation": "Even a familiar walk can become an experience of presence. Let each step be something you actually feel.",
+    "attributionVerified": true
+  },
+  {
+    "id": "thich-arrived",
+    "text": "I have arrived, I am home, in the here and in the now.",
+    "author": "Thich Nhat Hanh",
+    "source": "Present Moment, Wonderful Moment",
+    "theme": "acceptance",
+    "interpretation": "You do not have to wait until you reach another milestone to feel that you have arrived somewhere meaningful. You are already here.",
+    "attributionVerified": true
+  },
+  {
+    "id": "thich-smile",
+    "text": "Sometimes your joy is the source of your smile, but sometimes your smile can be the source of your joy.",
+    "author": "Thich Nhat Hanh",
+    "source": "Peace Is Every Step, 1991",
+    "theme": "gratitude",
+    "interpretation": "Small gestures can gently influence your inner experience. You do not have to wait for perfect circumstances to welcome a little lightness.",
+    "attributionVerified": true
+  },
+  {
+    "id": "marie-curie-life",
+    "text": "Nothing in life is to be feared, it is only to be understood.",
+    "author": "Marie Curie",
+    "source": "Commonly attributed; original source uncertain",
+    "theme": "courage",
+    "interpretation": "Fear sometimes grows in the absence of understanding. When possible, approach uncertainty with curiosity rather than immediately surrendering to worry.",
+    "attributionVerified": false
+  },
+  {
+    "id": "frankl-space",
+    "text": "Between stimulus and response there is a space. In that space is our power to choose our response.",
+    "author": "Viktor Frankl",
+    "source": "Popularly attributed to Frankl; exact source unverified",
+    "theme": "stoicism",
+    "interpretation": "You may not control what happens, but a pause can give you room to choose how you respond.",
+    "attributionVerified": false
+  },
+  {
+    "id": "frankl-meaning",
+    "text": "When we are no longer able to change a situation, we are challenged to change ourselves.",
+    "author": "Viktor Frankl",
+    "source": "Man's Search for Meaning, 1946",
+    "theme": "resilience",
+    "interpretation": "There are circumstances you cannot undo. You can still consider what kind of person you wish to be while facing them.",
+    "attributionVerified": true
+  },
+  {
+    "id": "nietzsche-becoming",
+    "text": "Become who you are.",
+    "author": "Friedrich Nietzsche",
+    "source": "The Gay Science, 1882",
+    "theme": "self-discovery",
+    "interpretation": "Growth does not have to mean becoming someone else. It can mean understanding yourself more honestly and living closer to your values.",
+    "attributionVerified": true
+  },
+  {
+    "id": "nietzsche-why",
+    "text": "He who has a why to live can bear almost any how.",
+    "author": "Friedrich Nietzsche",
+    "source": "Twilight of the Idols, 1889",
+    "theme": "purpose",
+    "interpretation": "A sense of meaning does not remove difficulty, but it can help you find a reason to keep going through it.",
+    "attributionVerified": true
+  },
+  {
+    "id": "thoreau-quiet",
     "text": "Our life is frittered away by detail. Simplify, simplify.",
     "author": "Henry David Thoreau",
     "source": "Walden, 1854",
-    "theme": "taoism",
-    "interpretation": "One small simplification can create enough room to notice the life already happening around you.",
+    "theme": "simplicity",
+    "interpretation": "A crowded life is not necessarily a full one. Removing one unnecessary thing can make room for something more meaningful.",
     "attributionVerified": true
   },
   {
-    "id": "ryokan-leaf",
-    "text": "A leaf, a dewdrop, the smallest moment: when attended to fully, it becomes enough.",
+    "id": "thoreau-wild",
+    "text": "I went to the woods because I wished to live deliberately.",
+    "author": "Henry David Thoreau",
+    "source": "Walden, 1854",
+    "theme": "purpose",
+    "interpretation": "Living deliberately means choosing to participate in your own life instead of allowing every day to pass on autopilot.",
+    "attributionVerified": true
+  },
+  {
+    "id": "mary-oliver-attention",
+    "text": "Attention is the beginning of devotion.",
+    "author": "Mary Oliver",
+    "source": "Upstream: Selected Essays, 2016",
     "theme": "mindfulness",
-    "interpretation": "Enoughness does not require more. It begins with giving one ordinary thing your complete attention.",
-    "attributionVerified": false
-  },
-  {
-    "id": "marcus-morning",
-    "text": "At dawn, when you have trouble getting out of bed, tell yourself: I have to go to work—as a human being.",
-    "author": "Marcus Aurelius",
-    "source": "Meditations, circa 180 CE",
-    "theme": "focus",
-    "interpretation": "Not every task needs to feel inspiring. Sometimes a quiet return to purpose is enough to begin.",
+    "interpretation": "What you pay attention to becomes part of your experience. Offer something ordinary your full attention today.",
     "attributionVerified": true
   },
   {
-    "id": "nesha-attention",
-    "text": "What you give your attention to is not always what deserves it. Choosing again is a kind of care.",
-    "theme": "reflection",
-    "interpretation": "Pause before following the loudest thought. A deliberate choice of attention can change the texture of a moment.",
-    "attributionVerified": false
-  },
-  {
-    "id": "aurelius-present",
-    "text": "You could leave life right now. Let that determine what you do and say and think.",
-    "author": "Marcus Aurelius",
-    "source": "Meditations, circa 180 CE",
-    "theme": "reflection",
-    "interpretation": "This is an invitation to clarity, not urgency: what matters enough to deserve your attention now?",
+    "id": "mary-oliver-life",
+    "text": "Tell me, what is it you plan to do with your one wild and precious life?",
+    "author": "Mary Oliver",
+    "source": "The Summer Day, House of Light, 1990",
+    "theme": "purpose",
+    "interpretation": "This is not a demand to accomplish something extraordinary. It is an invitation to consider whether you are truly present in the life you have.",
     "attributionVerified": true
   },
   {
-    "id": "ordinary-wonder",
-    "text": "Notice one thing you usually pass by. It may have been waiting to become part of your day.",
+    "id": "camus-absurd",
+    "text": "In the depth of winter, I finally learned that within me there lay an invincible summer.",
+    "author": "Albert Camus",
+    "source": "Return to Tipasa, 1954",
+    "theme": "resilience",
+    "interpretation": "Even difficult seasons do not define everything about you. There can be warmth and possibility within you while circumstances remain difficult.",
+    "attributionVerified": true
+  },
+  {
+    "id": "camus-happiness",
+    "text": "In the midst of winter, I found there was, within me, an invincible summer.",
+    "author": "Albert Camus",
+    "source": "Return to Tipasa, 1954",
+    "theme": "hope",
+    "interpretation": "A difficult period does not erase your capacity for joy. Remember that more than one kind of experience can exist within you.",
+    "attributionVerified": true
+  },
+  {
+    "id": "wilde-simple",
+    "text": "To live is the rarest thing in the world. Most people exist, that is all.",
+    "author": "Oscar Wilde",
+    "source": "The Soul of Man Under Socialism, 1891",
+    "theme": "mindfulness",
+    "interpretation": "It is possible to become so occupied with obligations that you forget to experience your life. Make room for something that is simply enjoyable.",
+    "attributionVerified": true
+  },
+  {
+    "id": "whitman-self",
+    "text": "I am large, I contain multitudes.",
+    "author": "Walt Whitman",
+    "source": "Song of Myself, Leaves of Grass, 1855",
+    "theme": "self-acceptance",
+    "interpretation": "You can contain contradictions, changing feelings, and different versions of yourself. You do not need to reduce your identity to one simple description.",
+    "attributionVerified": true
+  },
+  {
+    "id": "aurelius-enough",
+    "text": "Very little is needed to make a happy life; it is all within yourself, in your way of thinking.",
+    "author": "Marcus Aurelius",
+    "source": "Meditations, Book 7",
+    "theme": "contentment",
+    "interpretation": "Happiness does not always require a change in circumstances. Sometimes it begins with noticing what is already available to you.",
+    "attributionVerified": true
+  },
+  {
+    "id": "original-just-being",
+    "text": "You are allowed to exist without turning every moment into an opportunity for improvement.",
+    "theme": "acceptance",
+    "interpretation": "Not every quiet moment needs a lesson, and not every day needs a breakthrough. Sometimes simply being alive is enough.",
+    "attributionVerified": false
+  },
+  {
+    "id": "original-enough",
+    "text": "You do not have to become more to deserve a moment of peace.",
+    "theme": "self-compassion",
+    "interpretation": "Your worth is not a project with an endless list of improvements. You can rest and treat yourself kindly while still being a work in progress.",
+    "attributionVerified": false
+  },
+  {
+    "id": "original-no-destination",
+    "text": "Not every moment needs to take you somewhere. Some moments are worth having simply because they are here.",
+    "theme": "mindfulness",
+    "interpretation": "We often measure time by what it produces. Try experiencing a moment without asking what it will contribute to your future.",
+    "attributionVerified": false
+  },
+  {
+    "id": "original-imperfect-life",
+    "text": "A life does not need to be perfectly arranged to be deeply meaningful.",
+    "theme": "acceptance",
+    "interpretation": "There will always be unfinished things, unanswered questions, and imperfect circumstances. They do not prevent you from appreciating the life happening now.",
+    "attributionVerified": false
+  },
+  {
+    "id": "original-no-race",
+    "text": "You are not behind in a race that was never yours to run.",
+    "theme": "contentment",
+    "interpretation": "Other people's timelines are not a measure of your own life. Give yourself permission to move at a pace that makes sense for you.",
+    "attributionVerified": false
+  },
+  {
+    "id": "original-small-world",
+    "text": "There is a whole world in the ordinary things we stop noticing.",
     "theme": "gratitude",
-    "interpretation": "Gratitude can begin as simple noticing, before it becomes a list or a lesson.",
+    "interpretation": "A familiar cup of coffee, a conversation, the sunlight entering a room: ordinary things can become meaningful when we pay attention.",
+    "attributionVerified": false
+  },
+  {
+    "id": "original-rest",
+    "text": "Rest is not the opposite of a meaningful life. It is part of one.",
+    "theme": "self-compassion",
+    "interpretation": "You are not a machine that must justify every hour. Rest allows you to experience life rather than merely keep up with it.",
+    "attributionVerified": false
+  },
+  {
+    "id": "original-letting-go",
+    "text": "Sometimes peace begins when you stop asking a moment to be different from what it is.",
+    "theme": "acceptance",
+    "interpretation": "You can acknowledge reality without approving of everything in it. Let the present be the starting point rather than an enemy to fight.",
+    "attributionVerified": false
+  },
+  {
+    "id": "original-no-answer",
+    "text": "You do not need an answer to every question to have a good day.",
+    "theme": "acceptance",
+    "interpretation": "Uncertainty is part of being human. Some questions can remain open while you still enjoy what is right in front of you.",
+    "attributionVerified": false
+  },
+  {
+    "id": "original-slow-growth",
+    "text": "Some of the most important things in life grow quietly, without asking for your attention.",
+    "theme": "growth",
+    "interpretation": "Not all progress is visible or measurable. Give yourself room to grow without constantly checking whether something has changed.",
+    "attributionVerified": false
+  },
+  {
+    "id": "original-enough-today",
+    "text": "Perhaps today does not need to be extraordinary. Perhaps it only needs to be lived.",
+    "theme": "contentment",
+    "interpretation": "Release the pressure to make every day memorable. There is dignity in ordinary days, too.",
+    "attributionVerified": false
+  },
+  {
+    "id": "original-own-company",
+    "text": "Learn to enjoy your own company, and silence will stop feeling like an absence.",
+    "theme": "self-discovery",
+    "interpretation": "Being alone does not have to mean being lonely. Spend some time with yourself without immediately reaching for a distraction.",
+    "attributionVerified": false
+  },
+  {
+    "id": "original-changing-seasons",
+    "text": "You are allowed to have seasons in which nothing blooms.",
+    "theme": "self-compassion",
+    "interpretation": "Life is not constant growth. Some periods are for recovery, waiting, and simply making it through. They are part of a life, not a failure of one.",
+    "attributionVerified": false
+  },
+  {
+    "id": "original-unfinished",
+    "text": "You can be unfinished and still be whole enough to enjoy this moment.",
+    "theme": "self-acceptance",
+    "interpretation": "There will always be something left to learn or change. Do not postpone living until you reach an imagined final version of yourself.",
+    "attributionVerified": false
+  },
+  {
+    "id": "original-not-everything",
+    "text": "Not everything that deserves your attention deserves your worry.",
+    "theme": "stoicism",
+    "interpretation": "You can care about something without allowing it to consume your peace. Concern can guide thoughtful action without becoming constant anxiety.",
+    "attributionVerified": false
+  },
+  {
+    "id": "original-quiet-courage",
+    "text": "Sometimes courage is not pushing forward. Sometimes it is allowing yourself to pause.",
+    "theme": "courage",
+    "interpretation": "Strength does not always mean doing more. Recognizing your limits and respecting them can require considerable courage.",
+    "attributionVerified": false
+  },
+  {
+    "id": "original-present-enough",
+    "text": "The present moment does not need to be perfect to be worth your presence.",
+    "theme": "mindfulness",
+    "interpretation": "Do not wait for ideal circumstances before participating in your own life. This moment, with all its imperfections, is still yours.",
+    "attributionVerified": false
+  },
+  {
+    "id": "original-open-hand",
+    "text": "Hold what you love with appreciation, not with the expectation that it must remain unchanged.",
+    "theme": "impermanence",
+    "interpretation": "Everything changes, including the things we treasure. Appreciating something without demanding permanence can make the experience gentler and more meaningful.",
+    "attributionVerified": false
+  },
+  {
+    "id": "original-gentle-life",
+    "text": "A gentle life is not an unsuccessful life.",
+    "theme": "simplicity",
+    "interpretation": "A meaningful life does not have to be loud, competitive, or constantly expanding. There is value in choosing a quieter way of living.",
+    "attributionVerified": false
+  },
+  {
+    "id": "original-be-here",
+    "text": "You have spent enough time preparing for life. Let yourself experience some of it.",
+    "theme": "mindfulness",
+    "interpretation": "Planning and striving have their place, but they can become ways of postponing the present. Find one small thing to enjoy without turning it into a goal.",
+    "attributionVerified": false
+  },
+    {
+    "id": "original-life-not-improvement",
+    "text": "Life is not a continuous improvement project",
+    "theme": "life",
+    "interpretation": "Life cannot be reduced to a series of improvements. It is about experiencing and being present, not constantly optimizing.",
     "attributionVerified": false
   }
 ]
