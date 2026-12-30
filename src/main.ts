@@ -89,6 +89,7 @@ function renderQuote(quote: Quote): void {
   quoteTheme.textContent = titleTheme(quote.theme)
   quoteInterpretation.textContent = quote.interpretation ?? ''
   renderQuoteImage(quote)
+  fitQuote()
   updateQuoteFavorite()
 }
 
@@ -108,6 +109,24 @@ function renderQuoteImage(quote: Quote): void {
   quoteImage.alt = baked ? `${quote.text}${quote.author ? ` — ${quote.author}` : ''}` : ''
   quoteImage.src = `${import.meta.env.BASE_URL}${quote.image}`
 }
+
+// Shrinks text written on a picture until it ends above the artwork,
+// whatever the font, screen size or quote length.
+const TEXT_LIMIT = 0.36 // share of the picture's height
+
+function fitQuote(): void {
+  thoughtCard.style.removeProperty('--quote-size')
+  if (!currentQuote.image || currentQuote.imageHasText) return
+  if (window.matchMedia('(max-width: 760px)').matches) return
+  const limit = quoteImage.clientWidth * (9 / 16) * TEXT_LIMIT
+  let size = parseFloat(getComputedStyle(quoteText).fontSize)
+  while (quoteBlock.offsetTop + quoteBlock.offsetHeight > limit && size > 14) {
+    size -= 1
+    thoughtCard.style.setProperty('--quote-size', `${size}px`)
+  }
+}
+
+new ResizeObserver(fitQuote).observe(quoteImage)
 
 // A missing or broken file falls back to the plain text.
 quoteImage.addEventListener('error', () => {

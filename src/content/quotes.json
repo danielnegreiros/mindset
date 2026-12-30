@@ -8,12 +8,12 @@
     "interpretation": "The mind can turn uncertainty into suffering long before anything has happened. Return to what is actually in front of you.",
     "attributionVerified": true,
     "enabled": true,
-    "image": "images/quotes/seneca-imagination.jpg"
+    "image": "images/quotes/seneca-imagination.jpeg"
   },
   {
     "id": "seneca-enough",
     "text": "It is not the man who has too little, but the man who craves more, that is poor.",
-    "image": "images/quotes/seneca-enough.jpg",
+    "image": "images/quotes/seneca-enough.jpeg",
     "imageTextWidth": 29,
     "author": "Seneca",
     "source": "Letters to Lucilius, Letter 2",
@@ -31,7 +31,7 @@
     "interpretation": "Death is beyond your control, but how you face it is not. Do not spend the life you have fearing its inevitable end.",
     "attributionVerified": true,
     "enabled": true,
-    "image": "images/quotes/epictetus-death.jpg"
+    "image": "images/quotes/epictetus-death.jpeg"
   },
   {
     "id": "epictetus-read-books",

@@ -355,8 +355,8 @@ main#top {
     padding: 0;
     text-shadow: 0 0 14px rgba(252,251,247,.9);
   }
-  .thought-slide .has-image blockquote p { font-size: 3.5cqw; line-height: 1.18; }
-  .thought-slide .has-image.long-quote blockquote p { font-size: 2.6cqw; }
+  .thought-slide .has-image blockquote p { font-size: var(--quote-size, 3.5cqw); line-height: 1.18; }
+  .thought-slide .has-image.long-quote blockquote p { font-size: var(--quote-size, 2.6cqw); }
   .thought-slide .has-image blockquote footer { margin-top: 1.4cqw; gap: 4px; flex-direction: column; font-size: max(.8rem, 1.5cqw); color: var(--forest); }
   .thought-slide .has-image blockquote footer span { padding: 0; border: 0; font-size: .85em; }
 }
