@@ -42,7 +42,8 @@
     "interpretation": "Knowledge means little if it never changes how you live. Let your actions demonstrate what your words claim to understand.",
     "attributionVerified": false,
     "enabled": true,
-    "image": ""
+    "image": "images/quotes/epictetus-read-books.jpg",
+    "imageTextWidth": 27
   },
   {
     "id": "epictetus-embody-philosophy",
@@ -53,7 +54,8 @@
     "interpretation": "You don't need to convince anyone that you are wise. Let your conduct speak for itself.",
     "attributionVerified": false,
     "enabled": true,
-    "image": ""
+    "image": "images/quotes/epictetus-embody-philosophy.jpg",
+    "imageTextWidth": 24
   },
   {
     "id": "epictetus-attention",
@@ -75,7 +77,8 @@
     "interpretation": "The belief that you already know enough is one of the greatest obstacles to learning. Stay curious, question your assumptions, and remain willing to be wrong.",
     "attributionVerified": true,
     "enabled": true,
-    "image": ""
+    "image": "images/quotes/epictetus-learning.jpg",
+    "imageTextWidth": 27
   },
   {
     "id": "epictetus-approval",
@@ -97,7 +100,8 @@
     "interpretation": "There is no perfect moment to begin becoming the person you want to be. Stop postponing what you already know you should do.",
     "attributionVerified": true,
     "enabled": true,
-    "image": ""
+    "image": "images/quotes/epictetus-how-long.jpg",
+    "imageTextWidth": 28
   },
   {
     "id": "epictetus-beautiful-choices",
