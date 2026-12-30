@@ -26,12 +26,12 @@
       <div class="carousel" id="carousel" aria-roledescription="carousel" aria-label="Still moments">
         <div class="carousel-track" id="carousel-track">
           <section class="carousel-slide thought-slide" aria-label="Today’s thought">
-            <div class="daily-thought" aria-labelledby="thought-heading">
-              <div class="section-heading">
-                <p id="thought-heading" class="eyebrow">Today’s thought</p>
-                <button class="icon-button favorite-button" id="quote-favorite" type="button" aria-label="Save this thought" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.35-7-10.08C5 7.7 7.24 5 10.25 5c1.2 0 2.25.52 2.75 1.25C13.5 5.52 14.55 5 15.75 5 18.76 5 21 7.7 21 10.92 21 16.65 12 21 12 21Z"/></svg></button>
+            <div class="daily-thought" id="thought-card">
+              <button class="icon-button favorite-button" id="quote-favorite" type="button" aria-label="Save this thought" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.35-7-10.08C5 7.7 7.24 5 10.25 5c1.2 0 2.25.52 2.75 1.25C13.5 5.52 14.55 5 15.75 5 18.76 5 21 7.7 21 10.92 21 16.65 12 21 12 21Z"/></svg></button>
+              <div class="thought-stage">
+                <img class="quote-image" id="quote-image" alt="" hidden />
+                <blockquote id="quote-block"><p id="quote-text"></p><footer><cite id="quote-author"></cite><span id="quote-source"></span></footer></blockquote>
               </div>
-              <blockquote><p id="quote-text"></p><footer><cite id="quote-author"></cite><span id="quote-source"></span></footer></blockquote>
               <div class="thought-meta"><div><span class="theme-label" id="quote-theme"></span><p id="quote-interpretation"></p></div><button class="text-button" id="another-thought" type="button">Another thought <span aria-hidden="true">→</span></button></div>
             </div>
           </section>

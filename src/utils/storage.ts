@@ -1,5 +1,9 @@
 const FAVORITE_QUOTES = 'still.favoriteQuotes'
 const FAVORITE_EXERCISES = 'still.favoriteExercises'
+const SEEN_QUOTES = 'still.seenQuotes'
+
+// Keeps the rotation working for this visit when storage is unavailable.
+let seenFallback: string[] = []
 
 function readIds(key: string): string[] {
   try {
@@ -17,6 +21,16 @@ function writeIds(key: string, ids: string[]): void {
   } catch {
     // The app remains fully usable when storage is unavailable.
   }
+}
+
+export function getSeenQuotes(): string[] {
+  const stored = readIds(SEEN_QUOTES)
+  return stored.length ? stored : seenFallback
+}
+
+export function setSeenQuotes(ids: string[]): void {
+  seenFallback = ids
+  writeIds(SEEN_QUOTES, ids)
 }
 
 export function getFavoriteQuotes(): string[] {

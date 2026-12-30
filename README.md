@@ -45,6 +45,10 @@ The website content is stored in plain JSON files under `src/content/`:
 
 A JSON editor or VS Code can be used to add, remove, or revise entries. Keep each entry in the existing format, preserve double quotes and commas, and keep the `id` field unique.
 
+Only quotes with `"enabled": true` are shown.
+
+To use a picture for a quote, put it in `public/images/quotes/`, add `"image": "images/quotes/<id>.jpg"` and set `enabled` to `true`. The app writes the quote on the picture (below it on phones), so leave the picture free of text, with a large, light, plain area left of centre. If a picture already contains the quote and author, also add `"imageHasText": true`. If the written quote runs into the artwork, add `"imageTextWidth": 29` (percent, default 36). 16:9, about 1600 px wide and under 250 KB works well.
+
 Available theme values are:
 
 `mindfulness`, `stoicism`, `buddhist-philosophy`, `taoism`, `gratitude`, `self-compassion`, `focus`, `nature`, `movement`, and `reflection`.

@@ -5,13 +5,24 @@ import quotesData from './content/quotes.json'
 import exercisesData from './content/exercises.json'
 import reflectionsData from './content/reflections.json'
 import type { Exercise, Quote, ReflectionPrompt, Theme } from './types/content'
-import { selectExercise, selectRandom } from './utils/selection'
-import { getFavoriteExercises, getFavoriteQuotes, toggleFavorite } from './utils/storage'
+import { selectExercise, selectFromBag, selectRandom } from './utils/selection'
+import { getFavoriteExercises, getFavoriteQuotes, getSeenQuotes, setSeenQuotes, toggleFavorite } from './utils/storage'
 
-const quotes = quotesData as Quote[]
+const quotes = (quotesData as Quote[]).filter((quote) => quote.enabled === true)
+const noQuote: Quote = {
+  id: 'none',
+  text: 'No thoughts are enabled yet.',
+  theme: 'reflection',
+  attributionVerified: false,
+  enabled: false,
+}
 const exercises = exercisesData as Exercise[]
 const reflections = reflectionsData as ReflectionPrompt[]
 
+const thoughtCard = document.querySelector<HTMLElement>('#thought-card')!
+const quoteBlock = document.querySelector<HTMLQuoteElement>('#quote-block')!
+const quoteImage = document.querySelector<HTMLImageElement>('#quote-image')!
+const anotherThought = document.querySelector<HTMLButtonElement>('#another-thought')!
 const quoteText = document.querySelector<HTMLParagraphElement>('#quote-text')!
 const quoteAuthor = document.querySelector<HTMLElement>('#quote-author')!
 const quoteSource = document.querySelector<HTMLElement>('#quote-source')!
@@ -32,7 +43,7 @@ const timer = document.querySelector<HTMLElement>('#timer')!
 const timerDisplay = document.querySelector<HTMLTimeElement>('#timer-display')!
 const timerToggle = document.querySelector<HTMLButtonElement>('#timer-toggle')!
 
-let currentQuote = selectRandom(quotes)
+let currentQuote = noQuote
 let currentExercise: Exercise | null = null
 let timerSeconds = 0
 let timerInterval: number | undefined
@@ -49,8 +60,16 @@ exerciseCategory.replaceChildren(
 )
 exerciseCategory.value = 'thought'
 
+function nextQuote(): Quote {
+  if (!quotes.length) return noQuote
+  const { item, seen } = selectFromBag(quotes, getSeenQuotes())
+  setSeenQuotes(seen)
+  return item
+}
+
 function updateSavedCount(): void {
-  const count = getFavoriteQuotes().length + getFavoriteExercises().length
+  const favoriteIds = getFavoriteQuotes()
+  const count = quotes.filter((quote) => favoriteIds.includes(quote.id)).length + getFavoriteExercises().length
   const savedCount = document.querySelector<HTMLElement>('#saved-count')!
   savedCount.textContent = String(count)
   savedCount.setAttribute('aria-label', `${count} saved items`)
@@ -69,8 +88,33 @@ function renderQuote(quote: Quote): void {
   quoteSource.textContent = quote.source ?? ''
   quoteTheme.textContent = titleTheme(quote.theme)
   quoteInterpretation.textContent = quote.interpretation ?? ''
+  renderQuoteImage(quote)
   updateQuoteFavorite()
 }
+
+// With an image, the quote sits on it (or below it on phones).
+// If the picture already has the text, the written quote is hidden.
+function renderQuoteImage(quote: Quote): void {
+  const baked = Boolean(quote.image && quote.imageHasText)
+  thoughtCard.classList.toggle('has-image', Boolean(quote.image))
+  thoughtCard.classList.toggle('long-quote', quote.text.length > 85)
+  quoteImage.hidden = !quote.image
+  quoteBlock.hidden = baked
+  thoughtCard.style.setProperty('--quote-width', `${quote.imageTextWidth ?? 36}%`)
+  // Drop the old picture so it never shows next to the new quote while loading.
+  quoteImage.removeAttribute('src')
+  if (!quote.image) return
+  // Empty alt when the quote is already on the page as text.
+  quoteImage.alt = baked ? `${quote.text}${quote.author ? ` — ${quote.author}` : ''}` : ''
+  quoteImage.src = `${import.meta.env.BASE_URL}${quote.image}`
+}
+
+// A missing or broken file falls back to the plain text.
+quoteImage.addEventListener('error', () => {
+  thoughtCard.classList.remove('has-image')
+  quoteImage.hidden = true
+  quoteBlock.hidden = false
+})
 
 quoteFavorite.addEventListener('click', () => {
   toggleFavorite('quote', currentQuote.id)
@@ -78,8 +122,8 @@ quoteFavorite.addEventListener('click', () => {
   updateSavedCount()
 })
 
-document.querySelector<HTMLButtonElement>('#another-thought')!.addEventListener('click', () => {
-  renderQuote(selectRandom(quotes, currentQuote.id))
+anotherThought.addEventListener('click', () => {
+  renderQuote(nextQuote())
 })
 
 function stopTimer(): void {
@@ -269,7 +313,9 @@ document.querySelector<HTMLButtonElement>('#close-favorites')!.addEventListener(
   document.querySelector<HTMLButtonElement>('#favorites-nav')!.focus()
 })
 
-renderQuote(selectRandom(quotes))
+quoteFavorite.hidden = !quotes.length
+anotherThought.hidden = quotes.length < 2
+renderQuote(nextQuote())
 chooseExercise()
 updateSavedCount()
 showSlide(0)

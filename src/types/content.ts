@@ -18,6 +18,12 @@ export interface Quote {
   theme: Theme
   interpretation?: string
   attributionVerified: boolean
+  enabled: boolean
+  image?: string
+  /** The picture already contains the quote and author. */
+  imageHasText?: boolean
+  /** Width of the text on the picture, in percent. Lower it if the text hits the artwork. */
+  imageTextWidth?: number
 }
 
 export interface Exercise {

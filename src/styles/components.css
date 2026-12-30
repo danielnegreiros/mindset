@@ -318,3 +318,54 @@ main#top {
   .timer-actions { justify-content: center; padding: 0; }
   .site-footer { height: 120px; }
 }
+
+/* Thought card: the picture leads. It is never cropped. */
+.thought-slide .daily-thought {
+  position: relative;
+  min-height: 0;
+  max-height: 100%;
+  overflow-y: auto;
+  padding: 0;
+}
+.thought-slide .daily-thought.has-image {
+  width: min(1120px, 100%, max(560px, (100dvh - 310px) * 16 / 9));
+}
+.daily-thought > .favorite-button {
+  position: absolute;
+  z-index: 1;
+  top: 14px;
+  right: 14px;
+  background: var(--paper);
+}
+.thought-stage { position: relative; container-type: inline-size; }
+.quote-image { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; }
+.thought-slide blockquote { margin: 0; padding: 72px 48px 36px; }
+.thought-slide .thought-meta { margin: 0 32px; padding: 18px 0 22px; border-top: 0; }
+.thought-slide .has-image .thought-meta { margin: 0 24px; padding: 14px 0 16px; }
+.thought-slide .thought-meta p { max-width: 640px; margin-top: 4px; font-size: .9rem; line-height: 1.5; }
+.thought-slide .daily-thought:not(.has-image) .thought-meta { border-top: 1px solid var(--line); }
+
+/* Wide screens: write on the empty area left of centre. */
+@media (min-width: 761px) {
+  .thought-slide .has-image blockquote {
+    position: absolute;
+    top: 7%;
+    left: 23%;
+    width: var(--quote-width, 36%);
+    padding: 0;
+    text-shadow: 0 0 14px rgba(252,251,247,.9);
+  }
+  .thought-slide .has-image blockquote p { font-size: 3.5cqw; line-height: 1.18; }
+  .thought-slide .has-image.long-quote blockquote p { font-size: 2.6cqw; }
+  .thought-slide .has-image blockquote footer { margin-top: 1.4cqw; gap: 4px; flex-direction: column; font-size: max(.8rem, 1.5cqw); color: var(--forest); }
+  .thought-slide .has-image blockquote footer span { padding: 0; border: 0; font-size: .85em; }
+}
+
+/* Phones: the quote goes under the picture. */
+@media (max-width: 760px) {
+  .site-header { height: 76px; }
+  .thought-slide blockquote { padding: 68px 24px 8px; }
+  .thought-slide .has-image blockquote { padding: 18px 20px 0; }
+  .thought-slide .has-image blockquote p { font-size: 1.6rem; }
+  .thought-slide .thought-meta, .thought-slide .has-image .thought-meta { margin: 0 20px; }
+}

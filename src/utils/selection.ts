@@ -8,6 +8,26 @@ export function selectRandom<T extends { id: string }>(items: T[], previousId?: 
   return source[Math.floor(Math.random() * source.length)]
 }
 
+/**
+ * Shuffle bag: every item is picked once, in random order, before any repeats.
+ * `seen` holds the ids shown in this round, most recent last.
+ */
+export function selectFromBag<T extends { id: string }>(
+  items: T[],
+  seen: string[],
+): { item: T; seen: string[] } {
+  const ids = new Set(items.map((item) => item.id))
+  let round = seen.filter((id) => ids.has(id))
+  let pool = items.filter((item) => !round.includes(item.id))
+  if (!pool.length) {
+    const last = round[round.length - 1]
+    pool = items.length > 1 ? items.filter((item) => item.id !== last) : items
+    round = []
+  }
+  const item = selectRandom(pool)
+  return { item, seen: [...round, item.id] }
+}
+
 export function selectExercise(
   exercises: Exercise[],
   themes: Theme[] = [],
