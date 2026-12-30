@@ -89,7 +89,8 @@
     "interpretation": "When your sense of worth depends on others' approval, you surrender control over your own judgment. Learn to stand by your principles without an audience.",
     "attributionVerified": true,
     "enabled": true,
-    "image": ""
+    "image": "images/quotes/epictetus-approval.jpg",
+    "imageTextWidth": 30
   },
   {
     "id": "epictetus-how-long",
@@ -112,7 +113,8 @@
     "interpretation": "True beauty is not defined by appearance, possessions, or status. It is revealed through the quality of your decisions and the character behind them.",
     "attributionVerified": true,
     "enabled": true,
-    "image": ""
+    "image": "images/quotes/epictetus-beautiful-choices.jpg",
+    "imageTextWidth": 18
   },
   {
     "id": "epictetus-provocation",
@@ -123,7 +125,8 @@
     "interpretation": "Other people may provoke you, but your reaction is still yours to govern. Pause before allowing someone else's behavior to dictate your state of mind.",
     "attributionVerified": false,
     "enabled": true,
-    "image": ""
+    "image": "images/quotes/epictetus-provocation.jpg",
+    "imageTextWidth": 23
   },
   {
     "id": "epictetus-judgments",
@@ -134,7 +137,8 @@
     "interpretation": "Events do not carry the same meaning for everyone. Examine the judgments behind your distress, because changing your perspective can change your experience.",
     "attributionVerified": true,
     "enabled": true,
-    "image": ""
+    "image": "images/quotes/epictetus-judgments.jpg",
+    "imageTextWidth": 27
   },
   {
     "id": "epictetus-circumstances",
