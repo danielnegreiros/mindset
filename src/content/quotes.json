@@ -65,7 +65,7 @@
     "theme": "mindfulness",
     "interpretation": "Your attention shapes your thoughts, habits, and ultimately your character. Be deliberate about what you allow to occupy your mind.",
     "attributionVerified": true,
-    "enabled": true,
+    "enabled": false,
     "image": ""
   },
   {
@@ -149,7 +149,8 @@
     "interpretation": "Adversity does not necessarily create your character. It exposes the qualities, weaknesses, and principles that were already there.",
     "attributionVerified": false,
     "enabled": true,
-    "image": ""
+    "image": "images/quotes/epictetus-circumstances.jpg",
+    "imageTextWidth": 27
   },
   {
     "id": "marcus-welcome-events",
@@ -160,7 +161,8 @@
     "interpretation": "Resistance to reality adds unnecessary suffering. Accept what has happened, then focus your energy on responding with wisdom and strength.",
     "attributionVerified": false,
     "enabled": true,
-    "image": ""
+    "image": "images/quotes/marcus-welcome-events.jpg",
+    "imageTextWidth": 22
   },
   {
     "id": "epictetus-company",
@@ -171,7 +173,8 @@
     "interpretation": "The people around you influence your habits, attitudes, and ambitions. Choose relationships that encourage your growth rather than pull you away from your values.",
     "attributionVerified": true,
     "enabled": true,
-    "image": ""
+    "image": "images/quotes/epictetus-company.jpg",
+    "imageTextWidth": 27
   },
   {
     "id": "epictetus-essence-philosophy",
@@ -182,7 +185,8 @@
     "interpretation": "A peaceful life cannot depend entirely on circumstances, possessions, or other people. Build a sense of well-being rooted in your own character and choices.",
     "attributionVerified": false,
     "enabled": true,
-    "image": ""
+    "image": "images/quotes/epictetus-essence-philosophy.jpg",
+    "imageTextWidth": 23
   },
   {
     "id": "epictetus-self-mastery",
@@ -193,7 +197,8 @@
     "interpretation": "Freedom is more than the absence of external restrictions. If your desires, impulses, and emotions control you, you are not truly free.",
     "attributionVerified": true,
     "enabled": true,
-    "image": ""
+    "image": "images/quotes/epictetus-self-mastery.jpg",
+    "imageTextWidth": 27
   },
   {
     "id": "epictetus-control-value",
@@ -204,7 +209,8 @@
     "interpretation": "The more your happiness depends on things you cannot command, the more fragile it becomes. Invest your energy in what is genuinely yours to shape.",
     "attributionVerified": false,
     "enabled": true,
-    "image": ""
+    "image": "images/quotes/epictetus-control-value.jpg",
+    "imageTextWidth": 30
   },
   {
     "id": "epictetus-perceived-hurt",
@@ -215,7 +221,8 @@
     "interpretation": "An insult cannot determine your worth unless you allow it to define how you see yourself. Learn to separate what others say from what you believe about yourself.",
     "attributionVerified": false,
     "enabled": true,
-    "image": ""
+    "image": "images/quotes/epictetus-perceived-hurt.jpg",
+    "imageTextWidth": 18
   },
   {
     "id": "epictetus-wealth",
@@ -226,7 +233,8 @@
     "interpretation": "Having more does not necessarily make you richer. Contentment comes from needing less and appreciating what you already have.",
     "attributionVerified": false,
     "enabled": true,
-    "image": ""
+    "image": "images/quotes/epictetus-wealth.jpg",
+    "imageTextWidth": 26
   },
   {
     "id": "epictetus-external-good",
@@ -237,7 +245,8 @@
     "interpretation": "Do not make your happiness dependent on possessions, recognition, or circumstances. The foundation of a good life lies in the quality of your own character.",
     "attributionVerified": true,
     "enabled": true,
-    "image": ""
+    "image": "images/quotes/epictetus-external-good.jpg",
+    "imageTextWidth": 31
   },
   {
     "id": "epictetus-desire",
@@ -248,7 +257,8 @@
     "interpretation": "Uncontrolled desire creates endless dissatisfaction. Simplify what you pursue, and you will discover how much less you actually need to live well.",
     "attributionVerified": false,
     "enabled": true,
-    "image": ""
+    "image": "images/quotes/epictetus-desire.jpg",
+    "imageTextWidth": 19
   },
   {
     "id": "marcus-progress",
@@ -259,6 +269,7 @@
     "interpretation": "You cannot recover the time already spent, but you can decide what to do with the time remaining. Make every day an opportunity to become wiser and better.",
     "attributionVerified": true,
     "enabled": true,
-    "image": ""
+    "image": "images/quotes/marcus-progress.jpg",
+    "imageTextWidth": 32
   }
 ]

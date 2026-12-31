@@ -2,7 +2,10 @@ import './styles/theme.css'
 import './styles/base.css'
 import './styles/components.css'
 import quotesData from './content/quotes.json'
+import quoteReflectionsData from './content/quoteReflections.json'
 import exercisesData from './content/exercises.json'
+import moreExercisesData from './content/moreExercises.json'
+import quoteExercisesData from './content/quoteExercises.json'
 import reflectionsData from './content/reflections.json'
 import type { Exercise, Quote, ReflectionPrompt, Theme } from './types/content'
 import { selectExercise, selectFromBag, selectRandom } from './utils/selection'
@@ -16,8 +19,12 @@ const noQuote: Quote = {
   attributionVerified: false,
   enabled: false,
 }
-const exercises = exercisesData as Exercise[]
+const exercises = [...exercisesData, ...moreExercisesData] as Exercise[]
+const quoteExercises: Record<string, string> = quoteExercisesData
 const reflections = reflectionsData as ReflectionPrompt[]
+const quoteReflections: Record<string, string> = quoteReflectionsData
+// Used for any quote without a question of its own.
+const fallbackReflection = selectRandom(reflections).text
 
 const thoughtCard = document.querySelector<HTMLElement>('#thought-card')!
 const quoteBlock = document.querySelector<HTMLQuoteElement>('#quote-block')!
@@ -91,6 +98,8 @@ function renderQuote(quote: Quote): void {
   renderQuoteImage(quote)
   fitQuote()
   updateQuoteFavorite()
+  document.querySelector<HTMLHeadingElement>('#reflection-title')!.textContent =
+    quoteReflections[quote.id] ?? fallbackReflection
 }
 
 // With an image, the quote sits on it (or below it on phones).
@@ -143,6 +152,7 @@ quoteFavorite.addEventListener('click', () => {
 
 anotherThought.addEventListener('click', () => {
   renderQuote(nextQuote())
+  if (exerciseCategory.value === 'thought') chooseExercise()
 })
 
 function stopTimer(): void {
@@ -197,7 +207,13 @@ function chooseExercise(): void {
     ? currentQuote.theme
     : exercises.find((exercise) => exercise.theme === selectedCategory)?.theme
   const themes = selectedCategory === 'all' || !selectedTheme ? [] : [selectedTheme]
-  const exercise = selectExercise(exercises, themes, currentExercise?.id)
+  // Under "Today's thought", start with the exercise written for this quote.
+  const paired = selectedCategory === 'thought'
+    ? exercises.find((item) => item.id === quoteExercises[currentQuote.id])
+    : undefined
+  const exercise = paired && paired.id !== currentExercise?.id
+    ? paired
+    : selectExercise(exercises, themes, currentExercise?.id)
   renderExercise(exercise)
 }
 
@@ -231,9 +247,6 @@ timerToggle.addEventListener('click', () => {
 document.querySelector<HTMLButtonElement>('#timer-reset')!.addEventListener('click', () => {
   if (currentExercise) resetTimer(currentExercise)
 })
-
-const reflection = selectRandom(reflections)
-document.querySelector<HTMLHeadingElement>('#reflection-title')!.textContent = reflection.text
 
 const favoritesSection = document.querySelector<HTMLElement>('#favorites')!
 const favoritesContent = document.querySelector<HTMLElement>('#favorites-content')!

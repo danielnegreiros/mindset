@@ -1,0 +1,50 @@
+[
+  {
+    "id": "one-lesson-practised",
+    "title": "Practise one lesson",
+    "description": "Take one idea you already know and give it a place in your day.",
+    "durationMinutes": 3,
+    "theme": "wisdom",
+    "instructions": [
+      "Recall something useful you have read or heard.",
+      "Say it in your own words.",
+      "Think of one ordinary moment today where it applies.",
+      "Decide what you will actually do in that moment.",
+      "Let doing it matter more than talking about it."
+    ],
+    "reflectionPrompt": "Which lesson do you know well but rarely practise?",
+    "hasTimer": false
+  },
+  {
+    "id": "begin-small",
+    "title": "Begin before you feel ready",
+    "description": "Turn something you keep postponing into one small first step.",
+    "durationMinutes": 5,
+    "theme": "action",
+    "instructions": [
+      "Think of something you have been putting off.",
+      "Choose a first step small enough to take today.",
+      "Set aside what you need for that step.",
+      "Work on it until the timer ends.",
+      "Stop there if you like; you have begun."
+    ],
+    "reflectionPrompt": "What made starting easier or harder than you expected?",
+    "hasTimer": true
+  },
+  {
+    "id": "let-a-want-wait",
+    "title": "Let a want wait",
+    "description": "Notice a desire without acting on it straight away.",
+    "durationMinutes": 3,
+    "theme": "self-discipline",
+    "instructions": [
+      "Think of something you want right now.",
+      "Notice where the wanting shows up in your body.",
+      "Leave it unanswered until the timer ends.",
+      "Ask what you already have that meets the same need.",
+      "Decide again, calmly."
+    ],
+    "reflectionPrompt": "Did the want change while you waited?",
+    "hasTimer": true
+  }
+]
